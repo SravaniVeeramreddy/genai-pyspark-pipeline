@@ -1,0 +1,1001 @@
+customer_id,name,email,city,state,signup_date,segment
+CUST-00001,Tiffany Ramirez,melendezraymond@example.net,Joshuachester,WA,2025-01-20,returning
+CUST-00002,Melissa Hensley,scotthill@example.net,West Madelinechester,NV,2025-08-31,new
+CUST-00003,Tyler Holland,zsmith@example.org,New Phillip,AZ,2024-12-21,new
+CUST-00004,Nicole Schultz,annacarpenter@example.org,Port Gabriel,ID,2025-02-11,vip
+CUST-00005,Tiffany Keller,williamspamela@example.com,Willisport,NY,2023-09-18,new
+CUST-00006,Jeffrey Myers,alexandra08@example.com,South Davidton,MO,2026-04-07,vip
+CUST-00007,Brandon Rodriguez,santiagocorey@example.org,Lake Robertland,PR,2023-08-11,returning
+CUST-00008,George Bowers,ihardy@example.net,Dickersonchester,UT,2024-08-16,new
+CUST-00009,Kelly Randall,wayne26@example.net,Port Paultown,PR,2026-03-09,new
+CUST-00010,Nathan Gutierrez,nathanielwilson@example.net,Sullivanborough,NM,2026-07-20,returning
+CUST-00011,Michael Thomas,abigail53@example.net,Harrisonfurt,SC,2025-12-11,returning
+CUST-00012,Catherine Jones DDS,hvazquez@example.net,Lake Chelsea,VA,2026-02-25,vip
+CUST-00013,Tabitha Williams,brownpaula@example.com,South Donald,PA,2024-07-11,vip
+CUST-00014,Kayla Reeves,nicole24@example.com,Turnerbury,KS,2025-05-06,vip
+CUST-00015,Maria Bullock,guzmanchristopher@example.com,Househaven,NC,2023-12-26,new
+CUST-00016,Michael Howard,tyler52@example.org,North Margaretberg,PR,2026-02-27,returning
+CUST-00017,David Cook,howardperez@example.net,Cummingschester,TX,2025-06-25,vip
+CUST-00018,Eddie Mcdonald,sean58@example.net,West Gregorymouth,NM,2024-08-03,vip
+CUST-00019,James Mcpherson,crystaldickerson@example.org,Port Dylan,UT,2023-10-30,vip
+CUST-00020,Ronald Richard,dorothy64@example.com,Brianview,NC,2024-06-26,vip
+CUST-00021,Stacy Brown,ihansen@example.org,Thomaston,IL,2024-10-15,new
+CUST-00022,Hunter Grimes,iwilliams@example.org,Camposville,ID,2025-02-08,vip
+CUST-00023,Steve Tyler,johnsonbrandi@example.org,North Michael,ID,2024-04-26,vip
+CUST-00024,Bob Hammond,djohnson@example.com,New Haroldside,MT,2024-02-19,new
+CUST-00025,Casey Woods,powelltimothy@example.net,Justinshire,LA,2024-06-25,returning
+CUST-00026,Lisa Maxwell,qfisher@example.net,Browntown,TX,2024-02-14,vip
+CUST-00027,Patrick Simmons,bfitzgerald@example.org,Christineton,OH,2024-07-16,new
+CUST-00028,Mike Bennett,kadams@example.net,West Rebecca,NC,2025-05-27,new
+CUST-00029,Steven Lane,kathryn58@example.com,Michaelstad,IA,2025-03-20,returning
+CUST-00030,Joshua Wagner,jhardin@example.com,Port Kimberly,FL,2023-11-05,returning
+CUST-00031,Christopher Jones,sjackson@example.org,West Bruce,AS,2025-06-14,returning
+CUST-00032,Deborah Watkins,golson@example.com,South Donna,MP,2024-10-14,new
+CUST-00033,Thomas Arias,greenjacqueline@example.org,East Samanthaton,AS,2023-12-02,new
+CUST-00034,Christopher Hawkins,howalter@example.com,Lake Daniel,CT,2024-09-20,returning
+CUST-00035,Natalie Duarte,gardnersteven@example.com,West Cassandrastad,KS,2023-10-08,returning
+CUST-00036,Stephen Reid,masonrobin@example.com,Lake Johnside,VT,2025-05-14,new
+CUST-00037,Charles Rodriguez,austinwilliam@example.com,North Tyler,KY,2025-07-21,new
+CUST-00038,Deborah Holmes,micheal27@example.com,Craighaven,KS,2025-05-31,new
+CUST-00039,Michelle Dunlap,sarah10@example.net,Freyberg,OK,2026-06-05,vip
+CUST-00040,Jamie Allen,juliedaniel@example.net,Lake Ernestchester,DE,2025-05-28,new
+CUST-00041,Amy Lee,latoya94@example.org,Austinfort,IN,2024-01-20,vip
+CUST-00042,Laura Giles,michaelallen@example.com,East Deborahfurt,MO,2025-02-18,vip
+CUST-00043,Michelle Blackburn MD,brendawilliams@example.com,Williamshaven,WI,2025-09-30,returning
+CUST-00044,John Jordan,christina15@example.com,West Ronald,WI,2023-10-31,returning
+CUST-00045,Johnny Cardenas,jennifer91@example.net,West Meghanville,NC,2023-09-08,new
+CUST-00046,Ronald Ochoa,imontgomery@example.com,East Aaron,OR,2023-08-26,new
+CUST-00047,Julie Oconnor,billysmith@example.net,Elizabethview,RI,2024-01-11,new
+CUST-00048,Kyle Watson,donaldgraham@example.com,West Kyle,KY,2023-08-11,new
+CUST-00049,Patrick Riggs,davisrandy@example.org,Ramosstad,NM,2026-02-22,new
+CUST-00050,Thomas Ball,bstephens@example.org,Williamsmouth,WA,2025-04-05,new
+CUST-00051,Samantha Smith,knappjohn@example.com,Dixontown,MO,2023-08-05,returning
+CUST-00052,Ryan Williams,melissa88@example.com,Lake Mary,IA,2025-07-15,returning
+CUST-00053,Meredith Vaughan,daniel62@example.com,East Cherylton,VI,2024-12-25,vip
+CUST-00054,Jennifer Wheeler,williamsronald@example.net,Lake Christian,ND,2025-03-27,vip
+CUST-00055,Evelyn Young,myerstina@example.com,North Katherineville,WV,2024-12-16,vip
+CUST-00056,Bryan Jimenez,mathewpearson@example.com,New Charlotteshire,GA,2025-04-17,returning
+CUST-00057,Rebecca Porter,christopher24@example.org,Jessicachester,IN,2025-06-28,vip
+CUST-00058,Cheryl Peters,acrane@example.net,Chambersfort,MP,2024-10-29,returning
+CUST-00059,Shawn Blackburn,gregorybrown@example.org,Tonyamouth,ND,2024-03-05,vip
+CUST-00060,Justin Thompson,hshields@example.net,Port Victorport,GU,2025-12-26,vip
+CUST-00061,Willie Hanson,hamiltonphillip@example.org,Kristenfort,SD,2024-01-18,new
+CUST-00062,Andrew Hunt,gilesshelby@example.net,Antoniochester,ID,2024-10-21,vip
+CUST-00063,Amanda Wells,troy69@example.com,Austinbury,TN,2025-12-29,vip
+CUST-00064,Mark Brown,erinhunt@example.net,Sullivanton,MI,2026-05-17,new
+CUST-00065,Laura Conley PhD,castrojoshua@example.net,Castanedachester,AR,2024-05-13,new
+CUST-00066,Gary Woods,ianjohnson@example.com,Ashleybury,WA,2024-11-26,vip
+CUST-00067,Nicole Miller,douglaswallace@example.net,Lake Jeffery,PR,2026-01-29,new
+CUST-00068,Christian Flores,monicabutler@example.net,Baileyfort,MA,2024-11-12,returning
+CUST-00069,Samantha Whitehead,mbarker@example.org,South Alyssa,MO,2024-11-27,new
+CUST-00070,Katherine Taylor,xparker@example.com,North Janetville,MS,2025-10-24,new
+CUST-00071,Renee Hunter,banksadam@example.com,New Michaelshire,NH,2025-06-06,returning
+CUST-00072,Michael Watson,robert58@example.com,Lake Lindsaymouth,CO,2024-04-27,returning
+CUST-00073,Joseph Jones,bowenann@example.net,South Bryan,ME,2025-06-23,new
+CUST-00074,Dr. Charles Morris,jamesaguilar@example.org,West Karlside,NM,2025-09-01,new
+CUST-00075,David Moss,adrian43@example.com,Mckeehaven,DC,2025-09-01,returning
+CUST-00076,Jessica Carlson,sforbes@example.com,West Laura,AZ,2023-12-21,returning
+CUST-00077,Tina Gentry,teresathomas@example.org,Eileenside,CT,2024-02-09,new
+CUST-00078,Amy Castro,peterspaul@example.com,North Brandonmouth,KS,2024-09-05,new
+CUST-00079,Adrienne Novak,kbowen@example.net,West Stevenhaven,AK,2026-01-01,vip
+CUST-00080,Laura Fleming,christineosborne@example.com,East Rodneymouth,AK,2024-12-19,returning
+CUST-00081,Stephen Poole,xwhitehead@example.com,Brentville,NV,2025-10-24,new
+CUST-00082,Amanda Hughes,jennifer25@example.net,Jenniferfort,NV,2024-12-25,new
+CUST-00083,David Sanchez,joseph96@example.org,Lake Matthewland,AZ,2025-08-19,returning
+CUST-00084,Veronica Moran,jennifer32@example.org,Johnhaven,ND,2024-04-29,vip
+CUST-00085,David Romero,wanderson@example.com,West Cynthia,TN,2023-12-31,returning
+CUST-00086,Joshua Hernandez,hooverwanda@example.org,North Nicole,PA,2024-02-12,vip
+CUST-00087,Jennifer Johnston,qhines@example.com,Port Donna,CT,2026-02-10,returning
+CUST-00088,James Patton,meghanrichardson@example.com,South Brendafort,SD,2023-08-05,returning
+CUST-00089,Janet Ortega,joyortega@example.net,East John,MI,2024-02-25,returning
+CUST-00090,Donna Jimenez,michael63@example.net,North Jesusborough,NH,2026-02-13,returning
+CUST-00091,Francisco Brown,howardjohn@example.net,Lake Jacob,CO,2025-02-20,vip
+CUST-00092,Wayne Cervantes,norrischristine@example.net,Robertsonland,MO,2026-04-17,returning
+CUST-00093,Caitlin Fernandez,ladams@example.com,Perkinsborough,ND,2024-01-18,new
+CUST-00094,Steven Jones,whitejonathan@example.org,New Angela,PW,2024-12-06,vip
+CUST-00095,Brandon Johnson,nancygates@example.net,North Robertmouth,TN,2025-11-11,vip
+CUST-00096,Michelle Hill,christopherhoward@example.net,Bakerbury,PR,2025-01-11,new
+CUST-00097,Carrie Clark,stricklandjoanne@example.net,West Omarside,MH,2025-05-30,returning
+CUST-00098,Ashley Frazier,joseph93@example.org,Guerreroview,PA,2026-07-15,new
+CUST-00099,Deborah Barnes,thorntonbrad@example.com,Port Jasonport,PA,2025-10-13,returning
+CUST-00100,Heather Bell,ericcampbell@example.com,West Jennifer,OK,2025-04-29,vip
+CUST-00101,Robert Clarke,kennethgomez@example.org,Edwardmouth,VI,2025-02-25,new
+CUST-00102,April Johnson,charlesstephanie@example.org,North Johnhaven,FM,2025-10-29,new
+CUST-00103,Diana Phillips,xscott@example.org,Brittanyshire,WY,2025-02-27,returning
+CUST-00104,Bryce Mccann,andrew34@example.org,Martinfurt,WI,2024-04-15,returning
+CUST-00105,Michael Reilly,john28@example.net,Timothyborough,LA,2025-03-07,returning
+CUST-00106,Cristian Allen,dennis49@example.com,New Thomas,SC,2024-02-24,new
+CUST-00107,Tina Quinn,amyware@example.net,Mckinneyville,VT,2024-08-28,returning
+CUST-00108,Jessica Smith,robertsonjuan@example.com,Cassiemouth,FL,2025-01-17,returning
+CUST-00109,Barbara Miller,daleramsey@example.org,Michaelchester,PW,2025-03-02,new
+CUST-00110,Paul Fisher,michaeljones@example.net,Lake Brian,NE,2023-09-26,new
+CUST-00111,Jennifer Mclaughlin,williscathy@example.net,North Elizabeth,MS,2025-03-09,new
+CUST-00112,Alyssa Jackson,obrienelizabeth@example.org,Barrettstad,ND,2026-03-04,returning
+CUST-00113,Gina Hernandez,sanchezerin@example.com,Port Nina,VT,2024-05-01,returning
+CUST-00114,Julie Schmidt,carlsonjustin@example.com,Derekport,OH,2023-12-21,new
+CUST-00115,Devin Freeman,hardybobby@example.com,Amandastad,DC,2024-08-04,returning
+CUST-00116,Samuel Johnson,juliachang@example.com,East Amanda,ND,2026-06-09,vip
+CUST-00117,Samuel Meyer,christophergrant@example.org,West Mary,MO,2024-12-15,returning
+CUST-00118,Gabrielle Lewis,lmoore@example.com,Lake Felicia,AS,2024-08-03,vip
+CUST-00119,Jennifer Foster,kimberlymorgan@example.com,Nathanielhaven,ME,2023-11-12,returning
+CUST-00120,Victoria Davies,taramartinez@example.org,New Christopherville,MI,2025-11-24,vip
+CUST-00121,James Baldwin,awillis@example.com,Lake Lisamouth,MP,2026-06-02,returning
+CUST-00122,Carolyn Daniels,lisajackson@example.net,Port Racheltown,PW,2024-06-17,returning
+CUST-00123,Amanda Smith,fowlerthomas@example.org,New Richardfort,PA,2025-06-07,new
+CUST-00124,Janice Medina,wheelerkara@example.com,Janetfort,AK,2025-09-02,vip
+CUST-00125,Madison West,zoe43@example.org,South Ashleystad,NJ,2024-03-17,new
+CUST-00126,John Welch,nicholaswhite@example.org,Gabrielport,CA,2024-08-06,new
+CUST-00127,Dominique Smith MD,gordonashley@example.net,Timothyshire,MN,2024-04-18,vip
+CUST-00128,Kenneth Montoya,khorn@example.net,Edwardsshire,IL,2023-08-24,new
+CUST-00129,Jason Perez,stonemelissa@example.com,East Ruthton,NE,2026-06-20,returning
+CUST-00130,Jimmy Martinez,jessica26@example.com,New Elizabeth,OR,2025-08-19,returning
+CUST-00131,Charles Martinez,ajones@example.net,North Benjamin,FL,2024-11-14,vip
+CUST-00132,Brittany Warren,wgrant@example.com,Port Michellechester,LA,2024-04-30,new
+CUST-00133,Misty Mcguire,hollandmichele@example.org,Jeffreymouth,MO,2024-12-17,returning
+CUST-00134,Mr. Benjamin White,kellyrobertson@example.org,New Ricky,HI,2025-01-01,vip
+CUST-00135,Erica Stevens,laurasmith@example.org,Port Gregoryland,DC,2025-09-21,vip
+CUST-00136,Thomas Green,daniellepowell@example.net,East Krystalberg,FL,2023-08-12,returning
+CUST-00137,Lauren Simon,qwhite@example.org,West Ann,MS,2023-10-19,new
+CUST-00138,Tammy Hall,rtodd@example.org,South Erin,WY,2024-12-08,returning
+CUST-00139,Melissa Barry,brownmichelle@example.org,New Mistychester,NH,2025-09-08,returning
+CUST-00140,Vanessa Miller,jason46@example.com,Bryanberg,CT,2023-08-20,returning
+CUST-00141,Mrs. Shelly Orozco,eglover@example.com,Davidville,FM,2024-07-25,new
+CUST-00142,Angie Meyer,matthew57@example.com,Mcphersonview,SD,2026-05-01,returning
+CUST-00143,Christopher Thompson,william26@example.net,New Martinville,AZ,2026-02-08,vip
+CUST-00144,Eric Cole,erin60@example.org,Russellfurt,MA,2024-12-30,returning
+CUST-00145,Michael Lewis,brian07@example.org,Riverashire,DE,2026-06-17,new
+CUST-00146,Mary Gilbert,lisa73@example.net,West Francisco,MH,2025-09-18,vip
+CUST-00147,Danielle Vega,lambsuzanne@example.com,Sherylborough,HI,2024-04-23,vip
+CUST-00148,Allison Osborn MD,hamiltontheresa@example.net,Ellisonview,MN,2024-02-12,new
+CUST-00149,Michael Robles,coopermariah@example.com,Valdezbury,FL,2025-08-31,returning
+CUST-00150,Thomas Carroll,keysean@example.net,Jamesberg,NV,2025-09-23,returning
+CUST-00151,Linda Lutz,fosterleonard@example.com,Allenberg,DC,2026-06-05,vip
+CUST-00152,Tina Kim,kimberlygarcia@example.net,New Heatherton,MS,2024-10-11,vip
+CUST-00153,Eric Brady,sandra84@example.net,North Kathryn,AR,2024-05-05,new
+CUST-00154,Brandy Wiley,emily23@example.com,Jacksonborough,IL,2026-03-24,new
+CUST-00155,Robert Castillo,edward34@example.org,North Joseberg,MT,2025-12-07,vip
+CUST-00156,Stephanie Johnson,xchavez@example.net,Jillberg,AR,2026-02-01,new
+CUST-00157,Stanley Andrews,debra18@example.com,North Charlottemouth,LA,2024-10-01,returning
+CUST-00158,Brian White,mariahmartinez@example.org,North Brookeborough,MD,2023-10-01,returning
+CUST-00159,Troy Cox,graymelissa@example.org,Williamborough,TX,2024-06-28,vip
+CUST-00160,Cheryl Webb,bettycrawford@example.net,Jeffreyborough,NH,2023-08-03,new
+CUST-00161,Eric Smith,jamiedavies@example.com,Dannyview,MO,2024-07-05,new
+CUST-00162,Lindsey Green,katie21@example.org,South Josephburgh,GA,2026-05-17,returning
+CUST-00163,Susan Boone,joneswilliam@example.com,Riosmouth,MA,2024-08-05,vip
+CUST-00164,Gregory Alexander,gouldemily@example.com,Port Mariaburgh,MP,2026-03-12,vip
+CUST-00165,Donna Gardner,arthur97@example.net,New Williammouth,NE,2024-08-27,vip
+CUST-00166,Richard Miller,garyreynolds@example.com,South Angelaport,TX,2024-10-28,vip
+CUST-00167,Joshua Mitchell,ybarnes@example.com,Lake Matthewfort,NJ,2025-01-25,vip
+CUST-00168,Douglas Lewis,todd48@example.org,Christianburgh,PR,2024-06-06,new
+CUST-00169,Larry Bright,caseygonzalez@example.org,South Raven,SD,2025-03-03,vip
+CUST-00170,Stacey Fleming,wilsonjacob@example.net,Amberside,IA,2025-09-29,new
+CUST-00171,Regina Fuller,justincollins@example.net,Lake Ryanville,AR,2024-07-01,new
+CUST-00172,Kristin Long,johnsondennis@example.com,Lake Monicamouth,HI,2023-10-28,new
+CUST-00173,Jordan Rose,anthony71@example.com,Cochranside,HI,2024-05-18,vip
+CUST-00174,Mandy Mahoney,roblesbeth@example.com,Georgeberg,NV,2023-08-09,returning
+CUST-00175,Julie Castro,taylormichelle@example.com,Thomashaven,PA,2024-05-09,vip
+CUST-00176,Beth Reese,mollyjimenez@example.com,West Kevin,TN,2023-11-01,new
+CUST-00177,Frederick Owens,danielsteven@example.org,New Lauren,WY,2024-07-12,new
+CUST-00178,Sarah Kidd,nicholaswilliams@example.net,Kathleenton,AZ,2023-09-03,returning
+CUST-00179,Jose Russell,zday@example.net,South Sarah,NY,2026-07-15,vip
+CUST-00180,Nicole Diaz,luke61@example.org,Luisside,MP,2026-04-21,new
+CUST-00181,Mary Young,hhowe@example.com,West Aaron,LA,2024-03-27,vip
+CUST-00182,Marvin Williams,brandon06@example.com,West Cassandramouth,KS,2024-12-03,vip
+CUST-00183,Jason Clark,vreese@example.org,Wilsonside,UT,2024-11-24,vip
+CUST-00184,Paul Rodriguez,achavez@example.net,Hayesstad,UT,2026-04-24,new
+CUST-00185,Joan Beck,kelly73@example.com,New Kathleen,MD,2024-11-21,vip
+CUST-00186,Douglas Jones,floresryan@example.net,Lake Adamside,FL,2024-08-21,returning
+CUST-00187,Dennis Chung,raymondwhite@example.org,Collinsfort,KY,2023-08-12,vip
+CUST-00188,Zachary Williams,dana70@example.net,Obrienstad,PR,2024-02-23,vip
+CUST-00189,Edwin Mendoza,thompsonlauren@example.com,Andreashire,SC,2024-08-02,returning
+CUST-00190,Jenny Gonzalez,sullivanchristy@example.com,North Brian,VA,2023-12-01,vip
+CUST-00191,Shawn Patel,samuelaustin@example.com,Tylerville,MO,2025-07-30,vip
+CUST-00192,Sarah Mcdonald,umcintosh@example.org,Lake Edward,HI,2026-02-05,returning
+CUST-00193,Dan Hines,ramseyeric@example.com,Boyerland,LA,2024-04-06,returning
+CUST-00194,Heather Stanton,tommymitchell@example.com,East Michaelmouth,MD,2023-12-22,returning
+CUST-00195,Zachary Farley,colenathan@example.net,Garciaburgh,IA,2023-10-07,vip
+CUST-00196,Kyle Morris,sarapacheco@example.com,East Danielbury,TN,2023-09-30,vip
+CUST-00197,Jennifer Morris,michaelwoods@example.org,Chentown,VT,2024-05-04,new
+CUST-00198,Pamela Saunders,martinrandy@example.org,North Jennifer,MA,2025-06-19,returning
+CUST-00199,David Aguilar,stephaniemoran@example.com,Amandaberg,MT,2024-02-29,returning
+CUST-00200,Margaret Campbell,palmerlinda@example.com,Millerview,GA,2025-05-14,new
+CUST-00201,Mrs. Chelsea Gonzalez DVM,simmonsjamie@example.net,Greenborough,CT,2026-05-04,vip
+CUST-00202,Bruce Gonzalez,brownmary@example.net,New Jessica,VI,2026-05-23,new
+CUST-00203,Erica Mcintyre,uali@example.net,Haleyfort,LA,2023-09-30,returning
+CUST-00204,Gabrielle Miller,bishopmegan@example.net,New Masonbury,DE,2025-08-10,returning
+CUST-00205,Caleb Williams,ricardo77@example.net,North Amyburgh,OH,2023-11-13,returning
+CUST-00206,Daniel Edwards,watsonsean@example.org,New Julie,KS,2023-11-17,new
+CUST-00207,Jonathan Fleming,harrisdiane@example.net,Lake Steve,TX,2025-06-07,new
+CUST-00208,Marvin Moreno,miguel22@example.com,South Jonathan,MT,2026-05-02,vip
+CUST-00209,Laura Golden,allencynthia@example.net,Port Tylerchester,VA,2025-12-09,vip
+CUST-00210,Carol Clark,murphymark@example.com,New Jeremy,OH,2023-12-19,vip
+CUST-00211,Kevin Atkinson,benjamin05@example.com,Dawsonstad,PW,2025-06-02,new
+CUST-00212,Michael Valenzuela,medinatiffany@example.org,Simonstad,MP,2025-08-02,returning
+CUST-00213,Paul Simmons,vburton@example.net,North Jeremiahview,WA,2026-01-26,new
+CUST-00214,Ryan Stevens,adrian15@example.org,Carlsonland,ND,2025-09-26,vip
+CUST-00215,William Payne,slewis@example.net,Deckertown,VI,2024-11-23,new
+CUST-00216,Stephen Duncan,thomashunt@example.org,East Noah,OK,2025-06-03,new
+CUST-00217,Donna Villarreal,pweaver@example.com,Taylorland,AR,2025-03-14,returning
+CUST-00218,Matthew Peters,charlesleon@example.net,West Lawrenceshire,VA,2025-08-08,returning
+CUST-00219,Melvin Espinoza,mgiles@example.org,East Teresamouth,TN,2024-09-10,new
+CUST-00220,Raymond Patton,reyesrachel@example.com,South David,CT,2026-07-18,vip
+CUST-00221,Peter Case,ruizwilliam@example.net,Jameshaven,DC,2024-02-03,vip
+CUST-00222,Emma Francis,erica72@example.net,Mcdanielburgh,WA,2024-10-12,vip
+CUST-00223,Joshua Galvan,kenneth18@example.net,Deanchester,MN,2023-11-25,returning
+CUST-00224,Michael West,lynndennis@example.org,New Frank,NV,2023-09-11,new
+CUST-00225,David Phillips,johnsonchristopher@example.com,Burkebury,NJ,2025-12-24,returning
+CUST-00226,Ronnie Campbell,lindafarrell@example.net,Rangelmouth,ME,2026-06-27,returning
+CUST-00227,Christopher Morrison,martinezanthony@example.com,Tammyside,OK,2025-03-27,new
+CUST-00228,Heidi Thomas,bowmanapril@example.org,East Sethport,UT,2023-08-22,returning
+CUST-00229,Mrs. Deanna Reed,freemanjohn@example.net,New Timothy,OR,2024-05-05,returning
+CUST-00230,Jonathan Bell,robertchen@example.net,Crystaltown,NH,2026-03-04,vip
+CUST-00231,Amber Cunningham,alvaradotroy@example.net,South Monique,ID,2025-09-23,new
+CUST-00232,Lorraine Morris,sharonhuerta@example.org,Wardmouth,MO,2026-01-10,returning
+CUST-00233,Walter Perez,rmason@example.net,Taylorland,MP,2025-08-26,vip
+CUST-00234,Amy Jackson,karendodson@example.com,Castroberg,SC,2025-02-27,returning
+CUST-00235,Matthew Miller,brandon12@example.com,Allisonshire,NE,2025-01-22,vip
+CUST-00236,Deanna Baker,eric00@example.org,Barrymouth,OR,2023-12-20,vip
+CUST-00237,Michael Wallace,emilyhickman@example.net,West Brandon,VT,2026-05-09,new
+CUST-00238,Jennifer Lewis,rhonda04@example.net,Port Oscar,VT,2024-07-25,new
+CUST-00239,Steven Terry,alanreed@example.com,Benjaminshire,DC,2024-07-18,new
+CUST-00240,Brent Todd,shieldskyle@example.org,West Jillfort,OK,2023-12-11,new
+CUST-00241,Donna Vaughn,donald90@example.org,New Paul,AZ,2025-06-22,vip
+CUST-00242,Isabella Cline,crystal20@example.net,West Erik,HI,2025-08-06,new
+CUST-00243,Michele Vargas,joanneparks@example.org,South Lauriemouth,MD,2023-10-08,returning
+CUST-00244,Joshua Morris,uespinoza@example.net,South Sharifort,OH,2026-05-16,returning
+CUST-00245,Bryan Simmons,frankmckenzie@example.com,New Cynthiashire,CT,2024-02-14,returning
+CUST-00246,Michael Rodriguez,clopez@example.org,Fernandezview,CA,2023-08-17,new
+CUST-00247,Sarah Sutton,chavezchristy@example.org,Jessicaton,PA,2026-02-06,vip
+CUST-00248,Nathan Keller,rwhite@example.org,East Gregoryborough,MS,2026-03-06,new
+CUST-00249,Randall Alexander,cynthia40@example.org,Hallport,MO,2025-04-09,vip
+CUST-00250,Renee Evans,umaxwell@example.net,Tammymouth,SC,2025-02-04,new
+CUST-00251,Carrie Smith,brooksrobert@example.org,Laramouth,CO,2024-12-26,returning
+CUST-00252,Dr. Sean Doyle,nwalker@example.com,West Tyler,DC,2024-12-21,vip
+CUST-00253,Christina Cisneros,scottmicheal@example.net,Lake Kevin,MS,2024-05-07,returning
+CUST-00254,Kyle Rowe,lewiskathleen@example.org,Littlefort,AZ,2023-11-28,vip
+CUST-00255,Derek Taylor,chaddavis@example.net,South Lorihaven,MS,2026-04-09,returning
+CUST-00256,Natalie Soto,carolyn55@example.com,Barrettberg,WA,2025-08-06,vip
+CUST-00257,Lisa Davis,sanderson@example.com,West Jonathanhaven,IN,2024-03-12,returning
+CUST-00258,Julie Dunn,william70@example.com,East Kenneth,AR,2025-10-22,vip
+CUST-00259,Joseph Carpenter,ericpena@example.net,South Erin,PW,2025-06-28,vip
+CUST-00260,Curtis Ford,egreen@example.org,Port Destiny,NE,2025-01-14,vip
+CUST-00261,Carla Davis,johnnymorrow@example.net,New Crystal,CO,2026-05-09,returning
+CUST-00262,Steven Hicks,victoria84@example.net,Jeanettemouth,MH,2024-09-28,vip
+CUST-00263,Jeffrey Kirk,mejiajessica@example.net,Parkerfurt,CO,2023-08-17,vip
+CUST-00264,Ebony Hines,russojasmine@example.org,Terrybury,TN,2025-04-06,vip
+CUST-00265,Anne Martin,jeremywade@example.com,Joshuachester,PR,2025-11-01,vip
+CUST-00266,Sandra Matthews,webbgabrielle@example.com,North Kimberly,CO,2025-07-05,vip
+CUST-00267,Patrick Everett,nhiggins@example.org,Cobbview,DC,2023-08-12,vip
+CUST-00268,Justin Wilson,ecarter@example.com,Alexisfort,NE,2025-05-12,vip
+CUST-00269,Mrs. Melissa Larsen,christophercarpenter@example.org,Port Brandymouth,AL,2026-05-19,new
+CUST-00270,Mrs. Olivia Pierce PhD,eric10@example.net,Christopherhaven,IL,2026-02-16,vip
+CUST-00271,Daniel Lawson,longangela@example.net,Jenniferstad,NH,2024-11-01,vip
+CUST-00272,Roger Spence,brooke87@example.net,Sweeneymouth,ND,2023-11-27,vip
+CUST-00273,Nichole Jordan,suttonmichael@example.org,Port William,LA,2023-11-11,new
+CUST-00274,Melissa Wagner,perezmarissa@example.org,Duranhaven,IL,2025-08-23,returning
+CUST-00275,Fred Brown,thompsonmike@example.com,Barrystad,WA,2026-01-06,returning
+CUST-00276,Carlos Robles,julia09@example.org,South Jason,MN,2024-12-29,returning
+CUST-00277,David Acevedo,millerjay@example.com,Hilltown,ME,2025-12-20,returning
+CUST-00278,William Doyle,brianna47@example.com,New Justinmouth,TX,2025-05-26,new
+CUST-00279,Richard Swanson,careyvernon@example.org,East Matthew,PR,2025-03-30,vip
+CUST-00280,Christopher Lopez,davismatthew@example.com,Lake Alexton,AL,2025-10-24,returning
+CUST-00281,Anthony Brown,christopher13@example.com,North Elizabethfurt,AL,2025-10-21,vip
+CUST-00282,Tyler Walker,linda15@example.net,Amandafurt,WI,2024-04-28,new
+CUST-00283,Malik Hubbard PhD,michael39@example.com,New Susanton,KY,2024-12-18,new
+CUST-00284,Chelsea Byrd,carla81@example.com,Williamston,SC,2024-09-14,vip
+CUST-00285,Kelly Padilla,dbarnes@example.com,Chandlerstad,VI,2023-10-21,new
+CUST-00286,Cory Howell,hbrooks@example.net,South Michaelville,HI,2023-10-25,returning
+CUST-00287,Noah Thomas,christian74@example.org,Scottfort,VT,2025-12-05,returning
+CUST-00288,Lisa Mathews,zdaniel@example.org,New Frankside,MS,2025-12-25,vip
+CUST-00289,Danielle Williamson,stephaniegonzalez@example.com,Laurenbury,UT,2023-11-30,vip
+CUST-00290,Anthony Morgan,faulknermatthew@example.com,North Danielleland,VA,2024-12-10,new
+CUST-00291,Jennifer King,kimberlywalsh@example.com,New Brandon,OH,2023-08-15,new
+CUST-00292,Lisa Ford,ryangood@example.org,North Rachel,MP,2026-01-07,vip
+CUST-00293,Julie Mccarthy,wanda04@example.org,Vaughanville,AZ,2024-06-29,returning
+CUST-00294,Jesus Johnson,martintimothy@example.com,Mooreview,LA,2024-11-15,returning
+CUST-00295,Nancy Norman,joshua86@example.com,West Tiffanyton,WI,2023-10-21,new
+CUST-00296,Alyssa Ferguson,kathrynwagner@example.com,West Debbie,LA,2023-12-24,new
+CUST-00297,Charles Wright,navarrocharles@example.org,North Jacobstad,MO,2025-09-13,returning
+CUST-00298,Austin Sanford,pagebrent@example.org,Evansberg,FL,2023-08-24,vip
+CUST-00299,William Collins,daniel54@example.com,Johnsonview,VT,2024-04-14,vip
+CUST-00300,Abigail Anderson,kellywarren@example.com,North Derrick,DC,2025-02-03,vip
+CUST-00301,Laura Peterson,gboyd@example.org,Williamston,NJ,2023-10-11,returning
+CUST-00302,Mario Reynolds,peter01@example.net,Garzafort,MP,2026-07-03,returning
+CUST-00303,Anthony Steele,brooke61@example.com,West Danny,PW,2024-02-26,returning
+CUST-00304,Karen Romero,lindacastaneda@example.net,Lake Timothy,RI,2025-02-10,returning
+CUST-00305,Christina Lloyd,meagan48@example.org,South Jamesberg,DC,2025-01-22,vip
+CUST-00306,Kimberly Carlson,richardsdouglas@example.org,Millerfort,MT,2026-04-09,returning
+CUST-00307,Timothy Ramirez,ydoyle@example.net,Rogersmouth,SD,2023-12-27,new
+CUST-00308,John Black,troy88@example.net,Johnnyland,FL,2026-01-05,vip
+CUST-00309,Lawrence Walker,reneegarcia@example.org,Joneschester,TN,2025-08-24,vip
+CUST-00310,Debbie Gonzalez MD,corey41@example.org,Port Stevenport,PA,2026-05-04,new
+CUST-00311,Timothy Jimenez,greid@example.org,North Robert,MS,2023-11-27,vip
+CUST-00312,Robert Cummings,christina23@example.net,Vincentbury,MO,2024-11-16,new
+CUST-00313,Jamie Perez,melissa42@example.com,East Hannah,AL,2024-11-04,vip
+CUST-00314,Ernest Jones,angeladaugherty@example.net,New Katherineberg,TN,2026-07-07,vip
+CUST-00315,Carrie Herman,stephanie95@example.net,Goodmanside,AL,2026-01-10,returning
+CUST-00316,Tracy Leach,kevinsanchez@example.com,East Megan,IA,2025-03-19,vip
+CUST-00317,James Lucas,michael83@example.org,North Donnachester,NY,2026-01-30,new
+CUST-00318,Heather Allen,carla78@example.org,Connerport,MA,2024-09-07,new
+CUST-00319,William Vargas,kimberlysmith@example.net,South Sarah,OR,2024-04-17,vip
+CUST-00320,Ryan Keller,yhernandez@example.org,West Charlesmouth,GA,2025-11-25,vip
+CUST-00321,John Horton,samantha36@example.com,East Brett,NH,2023-08-20,new
+CUST-00322,Diana Frost,suzanne74@example.net,Kochton,NJ,2025-09-26,new
+CUST-00323,Brian Harmon,xelliott@example.com,Port April,PR,2026-04-26,vip
+CUST-00324,Amanda Andrade,morrisonbradley@example.org,South Brittneytown,NH,2025-11-30,new
+CUST-00325,Steven Mills,aliciaedwards@example.com,West Maria,IA,2024-11-12,new
+CUST-00326,Timothy Jackson,bridgeteverett@example.com,Smithport,AR,2023-07-31,new
+CUST-00327,Edward Wells,nicholas10@example.net,South Melissahaven,SC,2025-04-20,returning
+CUST-00328,Amanda Schneider,jim44@example.org,Smithside,WY,2026-06-16,returning
+CUST-00329,Kenneth Horne,julierodriguez@example.net,Lake Brandon,MN,2024-12-12,new
+CUST-00330,Michael Schultz,cynthia75@example.com,Dawnburgh,VT,2026-02-24,new
+CUST-00331,Pamela Miller,herbert72@example.org,Barnetthaven,KY,2024-04-04,returning
+CUST-00332,Paul Flores,cpatel@example.net,Lake Charles,MS,2026-03-07,vip
+CUST-00333,Virginia House,bcampbell@example.com,New Christopher,MA,2025-07-14,new
+CUST-00334,Kayla Woods,qgreen@example.org,West Sara,PA,2026-01-15,returning
+CUST-00335,Tanya Schmidt,donald30@example.org,South Margaretborough,UT,2025-03-05,new
+CUST-00336,Heidi Marquez,rhondawright@example.org,Nelsonborough,DC,2025-07-08,new
+CUST-00337,Robert Gutierrez,bondpaul@example.com,North Joel,ND,2024-01-26,returning
+CUST-00338,Mrs. Beth Wright DDS,hancockbeth@example.org,Dustinmouth,OH,2025-03-04,new
+CUST-00339,Lauren Swanson,vfleming@example.com,Brianland,MD,2024-12-27,vip
+CUST-00340,Stephanie Matthews,greenbrittany@example.net,Bradfordfort,MT,2024-05-03,returning
+CUST-00341,Marc Maynard,robertsedward@example.org,Gardnerside,TX,2026-03-26,returning
+CUST-00342,Joseph Reynolds,zedwards@example.com,New Emily,KS,2026-04-18,new
+CUST-00343,Anna Elliott,mercadocraig@example.net,Changville,NJ,2026-04-03,returning
+CUST-00344,Jamie Jones,lancenunez@example.com,Danaborough,AZ,2024-02-18,new
+CUST-00345,Diane Miller,qterrell@example.com,Rodriguezmouth,PW,2026-02-20,new
+CUST-00346,Christopher Graham,opreston@example.org,North Ryanmouth,LA,2023-09-13,returning
+CUST-00347,Lynn Coleman,fshaffer@example.net,East Guyhaven,MA,2024-08-17,returning
+CUST-00348,Michael Briggs,jason47@example.com,East Stephanieland,VI,2026-05-28,new
+CUST-00349,Ariel Peters,meghanturner@example.org,North Derekstad,WA,2024-12-19,new
+CUST-00350,Jennifer Higgins,fgarcia@example.net,Peckbury,WV,2023-09-08,vip
+CUST-00351,Hannah Mcbride,joseph62@example.org,Baldwintown,CO,2026-01-11,new
+CUST-00352,Christopher Roberts,stevenvillanueva@example.com,Johntown,IN,2024-01-15,vip
+CUST-00353,Gregory Hahn,dbrown@example.com,North Jonathanshire,OH,2024-03-10,returning
+CUST-00354,Jennifer Mack,craig19@example.com,Port Juliebury,KY,2025-05-09,new
+CUST-00355,Brianna Hill,susanmckenzie@example.com,Smithview,AZ,2025-05-26,returning
+CUST-00356,Albert Solis,holtshannon@example.org,Fowlerport,VA,2025-05-20,returning
+CUST-00357,Brandon Chavez,michaelsmith@example.net,Mirandaburgh,MD,2024-03-20,returning
+CUST-00358,Amanda Shepherd,ljones@example.net,Jamesside,MO,2025-02-17,new
+CUST-00359,Barbara Crawford,davidpena@example.com,Ginahaven,HI,2026-05-02,returning
+CUST-00360,Shaun Dawson DDS,mark00@example.net,New Debrabury,RI,2023-07-28,new
+CUST-00361,Natasha Mendoza,matthew00@example.org,Nicholasmouth,HI,2024-05-09,vip
+CUST-00362,Michael Phillips,kmelton@example.com,Christineborough,CT,2025-04-22,new
+CUST-00363,John Ryan,jaywilliams@example.com,South Joseph,ID,2025-02-07,returning
+CUST-00364,Megan Alvarado,nicole49@example.org,Lake Daniel,FM,2023-12-22,returning
+CUST-00365,Amy Anderson,robert34@example.net,Smithchester,AK,2025-04-09,new
+CUST-00366,John Lloyd,micheal10@example.com,South Michelleland,NM,2024-10-06,new
+CUST-00367,Mrs. Paige Cochran,castilloaustin@example.net,Port Katie,MA,2025-05-16,vip
+CUST-00368,Jennifer Henderson,stevenguzman@example.org,Derekbury,FM,2024-05-26,new
+CUST-00369,Adam Berg,cynthia85@example.com,East Jaredville,WA,2025-11-02,vip
+CUST-00370,Karen Cervantes,joneskatherine@example.net,Aprilville,FL,2024-09-23,returning
+CUST-00371,Cheryl Williams,hartjoan@example.com,Timothybury,MH,2024-09-29,new
+CUST-00372,Felicia Ramos,shannon81@example.com,Davisbury,OR,2025-08-05,returning
+CUST-00373,Michael Price,christopher94@example.org,Gillchester,NJ,2024-05-13,vip
+CUST-00374,Taylor Evans,woodskaren@example.com,South Douglas,ND,2024-10-20,vip
+CUST-00375,Wayne Lopez,jmueller@example.net,South Amandastad,MS,2023-12-02,returning
+CUST-00376,John Roy,jessicaross@example.net,Port Heather,IL,2026-02-16,returning
+CUST-00377,Laura Simmons,kellywilliams@example.org,Jerrystad,NM,2025-03-29,new
+CUST-00378,Monique Perez,amywillis@example.com,Walkerville,CT,2026-06-05,vip
+CUST-00379,Anthony Stevens,dross@example.net,Whiteland,NJ,2026-03-25,new
+CUST-00380,Stacy Keller,andersonamanda@example.com,South Kimberly,MH,2023-10-30,vip
+CUST-00381,Laura Fernandez,chadmills@example.org,Lindaberg,MO,2024-02-16,new
+CUST-00382,Jacqueline Duncan,melissasmith@example.org,Samuelburgh,OH,2024-04-26,new
+CUST-00383,Jennifer Torres,michael17@example.net,West Tinamouth,NY,2023-12-02,new
+CUST-00384,Tanya Hall,flopez@example.net,Victoriashire,TX,2024-01-15,returning
+CUST-00385,Jeffery Russell,emilysmith@example.net,Barnettton,TX,2024-11-04,returning
+CUST-00386,Michael Robinson,emmajohnson@example.net,Stevenhaven,NY,2024-06-14,new
+CUST-00387,Samantha Jones,claytondavid@example.com,Shellyhaven,MH,2026-06-18,new
+CUST-00388,Charles Wells,jasonrivera@example.org,New Franciscoton,IL,2025-03-06,returning
+CUST-00389,Raymond Thompson,michael08@example.org,West Matthew,NM,2024-10-04,returning
+CUST-00390,Ronald Cooper,aguilarkelly@example.org,North Melissastad,OH,2025-11-29,vip
+CUST-00391,Joseph Valdez,william68@example.com,Barrybury,CO,2024-05-03,returning
+CUST-00392,Paula Smith,mauricereed@example.com,North Christine,ID,2025-06-02,returning
+CUST-00393,Mary Reyes,cynthia93@example.net,Port Jennifertown,HI,2025-12-13,returning
+CUST-00394,Alexis Morgan,christopher97@example.org,Susanfurt,NE,2024-11-19,vip
+CUST-00395,Angela Barrett,qmathews@example.org,West Devonville,MP,2024-04-14,new
+CUST-00396,Sarah Hendricks,jamiemartin@example.com,Port Stacyport,AS,2025-11-22,returning
+CUST-00397,Roy Perry,coreysloan@example.org,Port Keithfurt,OH,2024-07-16,returning
+CUST-00398,Theresa Good,fbaker@example.net,Lisahaven,OK,2023-09-07,new
+CUST-00399,Zachary Fischer,jonathanmueller@example.com,Damonside,NH,2026-03-01,vip
+CUST-00400,Donald Anderson,silvasheila@example.org,West Shannonshire,OK,2025-02-20,new
+CUST-00401,Elizabeth Cummings,christopher54@example.com,New Christopher,GA,2025-02-15,returning
+CUST-00402,Joseph Bautista,geraldvilla@example.org,Ebonyfort,CA,2024-10-01,vip
+CUST-00403,Loretta Herring,anthonysanchez@example.com,East Gabriel,MT,2026-04-08,vip
+CUST-00404,Mary Dunn,smithashley@example.com,Lake Joshua,VI,2026-03-01,new
+CUST-00405,William Lynch,david51@example.com,New Allen,SC,2025-06-18,returning
+CUST-00406,Amy Martin,anthony63@example.org,New Nathanchester,AK,2025-06-08,returning
+CUST-00407,Jennifer Mclaughlin,herreraseth@example.net,West Austinside,MH,2024-07-08,vip
+CUST-00408,Wesley Donovan,fishermichael@example.org,Garyborough,WY,2024-03-02,vip
+CUST-00409,Derek Holt,jessica76@example.net,South Melissa,CO,2023-08-01,vip
+CUST-00410,Stephanie Pierce,smithpeter@example.net,South Danielle,IN,2025-03-18,returning
+CUST-00411,Matthew Hensley,zbrown@example.net,Dominiquemouth,PR,2025-06-02,vip
+CUST-00412,Peter Kennedy,jenningsjessica@example.net,Stevenshire,MH,2023-07-27,new
+CUST-00413,Justin Olson,lisa67@example.net,Joseburgh,NY,2023-10-10,returning
+CUST-00414,Alyssa Copeland,melindamoore@example.org,New Tammyfurt,DE,2024-02-23,new
+CUST-00415,Tracy Arnold,andersonchristopher@example.com,Christophermouth,NE,2025-02-09,new
+CUST-00416,Michael Foley,daniel65@example.com,West Aaronberg,WV,2025-02-19,returning
+CUST-00417,Jill Figueroa,ckennedy@example.net,Lake Michelleview,MO,2024-03-13,vip
+CUST-00418,Alan Edwards,kristin23@example.net,Carterside,IA,2025-09-29,returning
+CUST-00419,Michael Smith,michael80@example.net,Santosburgh,AK,2023-08-25,new
+CUST-00420,Jessica Freeman,lisakirk@example.org,Port Richardstad,DE,2023-11-19,new
+CUST-00421,Robert Ponce,sabrinamiller@example.org,East Kimberly,HI,2024-05-11,new
+CUST-00422,Jennifer Young,markjohns@example.com,Johnberg,ID,2025-02-02,returning
+CUST-00423,James Rodriguez,nrichardson@example.com,Bartlettborough,VT,2024-12-25,vip
+CUST-00424,Mitchell Fernandez,dwayne30@example.net,New Lori,CT,2023-08-27,vip
+CUST-00425,Sharon Thompson,tonyallen@example.com,Cruzmouth,AR,2025-08-30,new
+CUST-00426,Michelle Torres,rebecca34@example.org,West Anthonytown,NE,2025-02-03,new
+CUST-00427,Denise Harris,harveyamy@example.net,Staceymouth,VI,2023-12-13,new
+CUST-00428,Carol Stein,jeremy84@example.org,South Marychester,VI,2024-04-01,new
+CUST-00429,Natalie Kirby,katiemurphy@example.net,North Paulmouth,HI,2026-03-17,returning
+CUST-00430,Rachel Butler,michelewashington@example.org,Ramirezberg,ME,2024-02-27,returning
+CUST-00431,Jennifer Bush,hruiz@example.net,Thomasside,GA,2024-01-12,new
+CUST-00432,Kimberly Bonilla MD,murphyangela@example.net,North Jonathan,PW,2024-08-05,vip
+CUST-00433,Christina Atkins,scott18@example.com,North Elizabeth,NE,2025-12-12,vip
+CUST-00434,David Romero,eatonjeffrey@example.org,New Timothy,IN,2026-01-18,returning
+CUST-00435,Debra Porter,robert93@example.com,Dylanberg,NM,2024-03-30,new
+CUST-00436,Dominique Scott,logandavid@example.com,Lake Kaylaton,PA,2024-05-28,new
+CUST-00437,Brandon Alvarado,bbarnes@example.net,Connorfurt,GA,2025-02-10,vip
+CUST-00438,Jonathan Mckinney,christina64@example.net,Sylviahaven,DE,2026-04-19,returning
+CUST-00439,Mary Ross,catherine90@example.com,Lopezburgh,MI,2024-04-27,returning
+CUST-00440,Mitchell Humphrey,benjaminpatton@example.org,Bowersfort,GA,2025-01-12,new
+CUST-00441,Scott Scott,larsonsamantha@example.net,North John,NE,2025-11-21,returning
+CUST-00442,Aaron Kelley,joseph14@example.org,Jameschester,MS,2025-05-05,vip
+CUST-00443,Yesenia Johnson DDS,drewferguson@example.org,New Deborahburgh,IA,2024-11-13,vip
+CUST-00444,Dr. Stephen Peck,lloydabigail@example.com,East Megan,NH,2026-01-07,new
+CUST-00445,Darryl Michael,jessicamorris@example.com,Erichaven,IL,2025-09-15,vip
+CUST-00446,Mark Reid,joseph77@example.net,Stevenmouth,AK,2026-07-01,vip
+CUST-00447,Kimberly Jones,abigailmeyer@example.com,North Lauren,SD,2023-10-29,returning
+CUST-00448,Kelly Blackburn,jerryparrish@example.org,New Jeremy,WY,2025-04-18,returning
+CUST-00449,Jennifer Porter,ginafry@example.net,East John,AL,2023-12-13,new
+CUST-00450,Patrick Pittman,rodriguezjeremy@example.com,Andrewborough,WV,2024-07-29,returning
+CUST-00451,Rebecca Fleming,paigemacdonald@example.com,Port Royview,WY,2024-08-23,vip
+CUST-00452,Kathy Pittman,bridgetevans@example.org,North Sarahside,WI,2023-12-14,vip
+CUST-00453,Melissa Flores,fletcherjohn@example.com,East Raymond,MS,2023-09-12,returning
+CUST-00454,Alicia Barnes,matthew93@example.com,Taylorchester,ID,2024-04-09,new
+CUST-00455,Cassie Reynolds,phamdiana@example.com,Boothside,CO,2024-12-25,returning
+CUST-00456,Jose King,williamsshane@example.net,West Karenside,NJ,2026-06-06,returning
+CUST-00457,Kathleen Castillo,corey05@example.org,East Brandon,ID,2025-10-04,new
+CUST-00458,Scott Stout,ariasdonald@example.org,Riverstown,NH,2023-09-26,returning
+CUST-00459,Lauren Parker,baileynicole@example.com,Port Jack,IL,2024-07-02,vip
+CUST-00460,Catherine Boone,brandongillespie@example.net,West Lisa,DE,2024-12-05,vip
+CUST-00461,Sarah Jackson,dthornton@example.org,West Tammy,GA,2026-04-09,new
+CUST-00462,Elizabeth Rogers,kenneth58@example.net,Bakerport,AR,2023-07-26,returning
+CUST-00463,William Jacobs,otownsend@example.org,Colemanberg,MS,2025-08-12,returning
+CUST-00464,Anthony Anderson,andersonsandra@example.org,Garrettbury,AZ,2025-10-10,new
+CUST-00465,Clinton Baker,zharris@example.net,New Emily,FL,2025-12-01,new
+CUST-00466,Joyce Adams,kennethwilliams@example.org,West Williamtown,MS,2025-09-09,new
+CUST-00467,Jason Harper,moniquematthews@example.net,East Michael,AL,2025-01-08,vip
+CUST-00468,Charles Gomez,smallmarie@example.com,West Traceyton,MT,2024-05-23,returning
+CUST-00469,Frank Preston,sherylwood@example.org,Hughesberg,PW,2025-10-03,new
+CUST-00470,Brandy Bradford,afrost@example.org,Williamborough,NE,2024-04-11,returning
+CUST-00471,George Davis,michaelpayne@example.com,North Johnland,ND,2024-09-18,vip
+CUST-00472,Debbie Myers,michaelhernandez@example.net,Mortonview,HI,2026-03-29,new
+CUST-00473,Troy Jennings,ljohnson@example.org,Carrland,PR,2026-05-29,new
+CUST-00474,Kevin Meza,jennifer90@example.org,West Maryview,OH,2023-12-12,new
+CUST-00475,Casey Gomez Jr.,todd15@example.org,Codymouth,AL,2024-07-03,vip
+CUST-00476,Julia Mercer,sharon46@example.org,North Angelaton,VI,2024-12-08,new
+CUST-00477,Meghan Clements,morrisdanielle@example.com,Port Hunterburgh,OK,2024-04-19,returning
+CUST-00478,Brandon Mason,zlogan@example.com,Anneside,SC,2026-06-24,returning
+CUST-00479,Vanessa Smith,gonzalezrobert@example.org,Petersonchester,WV,2025-02-24,vip
+CUST-00480,Tiffany Ryan,emartin@example.org,Victoriatown,SD,2023-10-22,new
+CUST-00481,Deborah Wood,maryschneider@example.org,South Tommy,OH,2024-08-27,returning
+CUST-00482,Cynthia Reed,maria49@example.org,Martinville,AZ,2024-10-30,vip
+CUST-00483,Jeremy Ferguson,nicole56@example.org,East Andrewville,VI,2025-01-23,returning
+CUST-00484,Christine Lowe,brooke22@example.com,Lake Dustin,PA,2025-12-02,new
+CUST-00485,Rachel Carrillo,rebecca23@example.com,East Tanya,MI,2025-09-26,vip
+CUST-00486,Michael Jennings,petersondrew@example.net,Hollyfort,IN,2024-05-29,vip
+CUST-00487,Carlos Todd,morrisoncharlotte@example.org,Lewismouth,NE,2024-05-29,returning
+CUST-00488,Gina Smith,yphillips@example.org,South Jennyburgh,MH,2025-02-18,vip
+CUST-00489,Vernon Watts,gabrielharmon@example.org,Adamville,MT,2024-07-11,returning
+CUST-00490,Stacy Arnold,craigpham@example.org,Lake Stephanieport,AS,2025-11-30,new
+CUST-00491,Jesus Davis,morrisanthony@example.net,East Gabriela,OR,2024-12-07,vip
+CUST-00492,Scott Dougherty,katherinelittle@example.net,South Julian,SC,2024-11-26,new
+CUST-00493,Martha Martin,salazarcolleen@example.org,South Davidshire,NV,2026-03-18,vip
+CUST-00494,Heather Sullivan,sarahcox@example.org,Hoganville,WI,2024-05-22,vip
+CUST-00495,Joshua Jones,arthur26@example.org,Lake Matthew,MH,2025-06-25,vip
+CUST-00496,Linda Boyd,danbecker@example.org,Lake Bettystad,MI,2025-08-16,vip
+CUST-00497,Mr. Andre Morrow,wcalhoun@example.com,North Tina,KY,2025-07-24,returning
+CUST-00498,Charlene Nelson,crobles@example.org,Danielborough,OH,2024-12-22,new
+CUST-00499,Mario York,matthew06@example.net,North Amandabury,MA,2024-03-10,new
+CUST-00500,Sheila Day,howardbrandon@example.com,East Ashleyberg,TX,2024-07-26,new
+CUST-00501,Aaron Goodman,iwhite@example.org,Matthewside,MA,2026-04-06,vip
+CUST-00502,Brandon Lopez,kathy96@example.com,Andreabury,CT,2025-10-19,vip
+CUST-00503,Ms. Rachel Baker MD,josephcole@example.net,Mortonborough,FL,2024-11-25,new
+CUST-00504,Tyler Jones,hcampbell@example.org,Kellyport,MT,2025-02-21,returning
+CUST-00505,Lori Lopez,hillgeoffrey@example.net,West Jeremy,NE,2025-03-20,returning
+CUST-00506,Lindsey Lane,mark41@example.org,New Stefanie,IN,2025-07-16,vip
+CUST-00507,Gregory Miller,thompsonmarvin@example.com,West Aprilville,GU,2026-06-04,returning
+CUST-00508,Scott Murray,matthew18@example.net,North Bettymouth,LA,2025-09-23,new
+CUST-00509,Steven Brown,kimespinoza@example.com,Derrickport,IA,2024-06-13,new
+CUST-00510,Tammy Allen,lopezchristopher@example.com,Adamsstad,VI,2024-10-20,vip
+CUST-00511,Rachel Meyer,jessicahartman@example.com,Steinborough,UT,2024-01-15,new
+CUST-00512,Michelle Bowen,rblake@example.com,Swansonstad,CO,2024-07-24,new
+CUST-00513,Jessica Rodriguez,stephaniesmith@example.net,Lake Tinafurt,ND,2025-01-28,vip
+CUST-00514,Robert Torres,cookscott@example.net,Fletcherside,TX,2026-05-11,returning
+CUST-00515,Joseph Stone,justin55@example.net,East Dawnhaven,UT,2026-03-25,new
+CUST-00516,Ryan Mclean,alexanderspencer@example.net,Brooksborough,MO,2024-02-23,returning
+CUST-00517,Stephen Griffin,damon26@example.net,North Jason,NJ,2024-04-30,vip
+CUST-00518,Jeremy Cook,rodriguezdouglas@example.com,Cynthiafort,DE,2026-06-01,new
+CUST-00519,David Hernandez,corey94@example.net,North Jay,NH,2025-02-07,returning
+CUST-00520,Tina Morrison,shieldsraymond@example.net,Carrollland,OH,2023-08-04,returning
+CUST-00521,Scott Welch,griffinblake@example.net,North Leeburgh,MN,2024-04-14,returning
+CUST-00522,Monique Blevins,fball@example.org,Lisaville,DC,2024-05-26,returning
+CUST-00523,Adrian Aguilar,paula61@example.net,Jocelynfurt,WA,2023-11-24,vip
+CUST-00524,Maria Brown,connorpalmer@example.org,North Nathanfurt,AK,2026-06-16,vip
+CUST-00525,Christopher Cross,jenniferramos@example.com,Laurenmouth,TX,2025-12-01,new
+CUST-00526,Alicia Durham,michellestevenson@example.org,Belindaburgh,ND,2024-06-30,returning
+CUST-00527,Kyle Mendoza,marydunn@example.net,East Ethan,AK,2024-04-12,new
+CUST-00528,Vincent Owens,brittanyatkins@example.net,Lake Julie,OR,2026-02-19,vip
+CUST-00529,David Adams,woodlauren@example.net,Port Robin,UT,2024-10-02,returning
+CUST-00530,April Harmon,shannongould@example.com,Ariasside,MH,2024-10-18,vip
+CUST-00531,Miss Mary Harrison,rpadilla@example.org,South Charles,CA,2023-08-02,new
+CUST-00532,Jake Villarreal,michelle06@example.org,Guyport,PA,2025-10-24,returning
+CUST-00533,Jason George,arichmond@example.org,East Mariahchester,NC,2024-11-05,returning
+CUST-00534,Kelly Colon,ryanburton@example.org,Huntertown,FM,2024-09-13,returning
+CUST-00535,Wesley Peterson,beckerjames@example.com,Port Louisstad,NJ,2023-12-08,new
+CUST-00536,Amy Dalton,qjones@example.net,South Christopher,KS,2024-08-22,new
+CUST-00537,Sierra Roberts,gonzalezfrederick@example.net,Port Kennethland,LA,2026-05-07,returning
+CUST-00538,Steven Love,ujenkins@example.com,New Jacobfort,GU,2024-07-28,new
+CUST-00539,Haley Perkins,nwalker@example.org,Fisherview,SC,2023-10-12,returning
+CUST-00540,Michael Henry,gina82@example.com,Laurenland,DC,2026-05-13,vip
+CUST-00541,Andrew Johnson,wilsonbrandon@example.com,Port Justinchester,CT,2025-11-04,new
+CUST-00542,Cassandra Leon,wosborn@example.org,New Brandon,MA,2026-01-18,vip
+CUST-00543,Anne Ward,thompsonstephanie@example.com,East Evanland,DE,2023-11-11,returning
+CUST-00544,Heather Williams,parrishjason@example.com,Lake Aaronberg,SC,2025-12-10,new
+CUST-00545,Jeremy Lam,sherrynavarro@example.com,Merritttown,KS,2024-08-15,new
+CUST-00546,Paula Townsend,randywilliams@example.org,Crossland,AR,2024-04-06,returning
+CUST-00547,Zachary Anderson,eallen@example.net,South Anna,ID,2025-06-04,new
+CUST-00548,Patrick Dawson,sonya20@example.net,New Brooke,SD,2025-07-24,vip
+CUST-00549,Alexis Stewart,xbrown@example.net,Greggburgh,PW,2025-12-02,new
+CUST-00550,Joshua Hudson,thomaslindsey@example.com,Lake Barbara,AS,2024-12-29,returning
+CUST-00551,Katie Carroll,llee@example.com,South Michaelshire,VI,2023-08-22,new
+CUST-00552,Mark Griffin,charlenewood@example.net,Lewisfort,NM,2026-03-07,new
+CUST-00553,Debbie Davidson,andrea75@example.net,North Randy,TX,2026-06-21,new
+CUST-00554,Jennifer Buchanan,ogarcia@example.com,Englishhaven,KY,2025-03-13,vip
+CUST-00555,Michael Long,kjordan@example.net,Walkerfurt,MI,2025-01-11,vip
+CUST-00556,Jennifer Reese,spearsangela@example.org,Vasquezport,VT,2026-06-12,new
+CUST-00557,Dr. Charlotte Pennington,qstanton@example.net,Williamfurt,HI,2023-08-25,new
+CUST-00558,Joshua Mcclure,maria94@example.org,North Jon,VI,2026-04-29,returning
+CUST-00559,Marc Miller,skane@example.org,North Laurenstad,ME,2023-09-08,new
+CUST-00560,Jillian Harris,marynguyen@example.org,North Robertbury,TN,2024-11-20,new
+CUST-00561,Michael Mcdowell,jonathandowns@example.com,East Ellentown,PA,2023-09-03,vip
+CUST-00562,Clayton Hall,mcintyreloretta@example.org,Fischerbury,OK,2026-04-10,new
+CUST-00563,Zachary Simmons,fergusonsteven@example.net,Richardsonstad,KY,2025-06-24,vip
+CUST-00564,Sheryl Smith,raymond97@example.com,Michaelstad,AL,2025-04-25,returning
+CUST-00565,Patrick Acevedo,dunndavid@example.net,Lauraburgh,OK,2024-09-30,returning
+CUST-00566,Patrick Hughes,hlin@example.org,East Eric,NV,2026-07-14,returning
+CUST-00567,Kristin Wheeler,sharon18@example.com,Edwardmouth,IL,2023-12-22,new
+CUST-00568,Amanda Bailey,amy34@example.com,West Michael,AR,2024-04-27,vip
+CUST-00569,Linda Hicks,palmerjoshua@example.net,Josephchester,KS,2024-06-02,vip
+CUST-00570,Audrey Brooks,joan87@example.com,New Logan,HI,2023-12-29,vip
+CUST-00571,Rachel Price,herrerajill@example.org,Tanyaberg,TX,2025-08-27,vip
+CUST-00572,Kendra Robbins,onealrichard@example.org,Spencerstad,MI,2024-03-13,vip
+CUST-00573,Brenda Stevens,garzalisa@example.net,West Heatherbury,PA,2024-12-27,new
+CUST-00574,Ian Williamson,christopher92@example.org,Jessicafort,NJ,2024-04-16,returning
+CUST-00575,Juan Pearson,bbranch@example.net,Lake Tiffanyton,NC,2026-03-22,returning
+CUST-00576,Brianna Gilmore,joshua41@example.com,Dixonland,DC,2024-06-14,new
+CUST-00577,Derrick Bailey,hinesjeremy@example.net,North Ruth,WV,2024-09-15,vip
+CUST-00578,Tabitha Burns,gutierrezgregory@example.net,New Eric,TX,2025-01-02,returning
+CUST-00579,Jason Bailey,ccampbell@example.net,East Maria,CO,2024-12-29,new
+CUST-00580,Patricia Powers,gutierrezlisa@example.org,East Jasonhaven,AR,2026-06-08,vip
+CUST-00581,Nathan Gonzalez,smoore@example.com,Lake Tammyfurt,RI,2026-01-18,vip
+CUST-00582,Joseph Green,simsbryan@example.net,New Keith,IN,2024-09-22,returning
+CUST-00583,Mrs. Kari Brown DDS,brett00@example.com,Jenniferside,CT,2025-02-04,vip
+CUST-00584,Eric Fuller,colemankim@example.com,Traceystad,OH,2024-07-20,new
+CUST-00585,Brian Fischer,nicolascolon@example.com,North Amy,VI,2024-08-28,vip
+CUST-00586,Robert Hess,bauergabriella@example.com,Beckbury,SC,2024-07-11,vip
+CUST-00587,Richard Norman,lesteralyssa@example.com,Evansmouth,SC,2025-01-24,new
+CUST-00588,Laura Watts,lisajohnson@example.net,Lake Ruth,MH,2024-05-15,vip
+CUST-00589,Debra Barker,kevinsmith@example.com,Lawrenceberg,DE,2025-08-12,new
+CUST-00590,Dr. Keith Welch Jr.,vasquezsarah@example.org,Ashleyhaven,AZ,2024-04-15,new
+CUST-00591,Whitney Murillo,ljones@example.org,Nicoleborough,KS,2023-09-20,returning
+CUST-00592,Kristy Flores,patricia93@example.net,Lake Stephen,GU,2025-06-21,new
+CUST-00593,Madison Ramos,heather20@example.org,Port Erichaven,RI,2025-11-19,returning
+CUST-00594,Edgar Hickman,douglascruz@example.net,New Yvonne,MA,2025-04-22,returning
+CUST-00595,Mrs. Caitlin Lucas,danielmartin@example.org,Schmidtborough,ID,2024-08-16,new
+CUST-00596,Spencer Rivera,oneillwilliam@example.net,Mooreburgh,LA,2025-09-20,vip
+CUST-00597,Robert Villa,tracy03@example.com,Jerryshire,NM,2023-11-07,returning
+CUST-00598,Christine Johnson,rogersanthony@example.com,New Maryburgh,ID,2023-10-22,new
+CUST-00599,Michael Lee,wjackson@example.com,West Ashley,DC,2024-03-05,returning
+CUST-00600,Carol Short,marie75@example.com,Vanessahaven,OK,2024-11-07,new
+CUST-00601,William Pacheco,mendozajamie@example.com,Lake Amy,CA,2024-06-17,vip
+CUST-00602,Christopher Solis,millermallory@example.com,Kristineville,OK,2026-02-26,returning
+CUST-00603,Cheyenne Kelley,brittanydavis@example.com,Dixonbury,HI,2024-07-05,new
+CUST-00604,Fernando Anderson,margaret00@example.org,Phelpsbury,TX,2025-05-30,returning
+CUST-00605,Christina Downs,amykennedy@example.com,Port Chelsea,DC,2026-02-05,returning
+CUST-00606,Michael Garrett,samanthascott@example.org,Port Kimberly,OR,2026-01-18,new
+CUST-00607,Michelle Richard,hyoung@example.org,New Susanfurt,AS,2026-03-16,new
+CUST-00608,Alexis Johnson,cliffordmiller@example.net,Jamesside,OH,2025-12-27,vip
+CUST-00609,Tina Snyder,usolis@example.org,Port Madisonton,PR,2025-04-09,new
+CUST-00610,John Reese,knoxpatrick@example.net,North Jacob,VI,2024-11-23,vip
+CUST-00611,Brandon Smith,millerkelly@example.com,Michaelton,WI,2024-08-25,vip
+CUST-00612,Kyle Chen,ldougherty@example.org,East Davidmouth,FM,2025-06-12,vip
+CUST-00613,Darrell Wolfe,hmiller@example.com,South Thomastown,MD,2025-06-12,vip
+CUST-00614,Andrew Morales,justin98@example.net,Bryanbury,NM,2024-10-27,new
+CUST-00615,Amy Adams,rclarke@example.net,Judithshire,NM,2025-03-27,returning
+CUST-00616,Kaitlyn Chung,joseph24@example.org,West Jessicaton,NV,2024-04-17,new
+CUST-00617,Robert Miller,leahmolina@example.net,Peterberg,CO,2025-10-27,vip
+CUST-00618,Andrea Fox,jessica63@example.org,Port Gregorychester,AZ,2023-09-27,new
+CUST-00619,Jennifer Lopez,brandon73@example.org,Alexandershire,ND,2025-03-09,new
+CUST-00620,Joseph Guzman,lauren20@example.com,East Melissaville,MS,2025-02-15,new
+CUST-00621,Joshua Robinson,elizabethrobles@example.com,Thompsonmouth,AK,2025-03-17,returning
+CUST-00622,Megan Cabrera,wcarter@example.net,Snowton,OR,2026-04-21,vip
+CUST-00623,Patrick Daniels,teresacooper@example.org,Codytown,CO,2025-02-20,vip
+CUST-00624,Kevin Barnett,mcdonaldrobert@example.org,North Amberchester,GU,2024-11-29,returning
+CUST-00625,Thomas Sullivan,pblake@example.com,Brownmouth,VI,2024-11-16,vip
+CUST-00626,Martin Cortez,earl18@example.com,Lisaland,ME,2025-05-20,vip
+CUST-00627,Michael Delgado,toddgarcia@example.com,South Emma,OK,2025-10-07,returning
+CUST-00628,Emily Richmond,tayloralyssa@example.net,Zacharyport,NH,2023-10-07,vip
+CUST-00629,Sonya Young,grusso@example.net,Davidville,NE,2026-03-17,new
+CUST-00630,Dana Wilson,jessicasmith@example.org,West Brian,MO,2025-09-02,new
+CUST-00631,Rachel Castillo,onealjoel@example.org,West Eric,MT,2023-08-26,new
+CUST-00632,Adam Perry,robin74@example.com,South Hannahmouth,ME,2024-07-07,vip
+CUST-00633,Kristen Adkins,lisa80@example.net,Brownmouth,MT,2026-01-26,vip
+CUST-00634,Pamela Watkins,cookbrooke@example.com,Port Jeremytown,OK,2024-11-11,returning
+CUST-00635,Karen Moore,moorevincent@example.org,South Jodi,DE,2026-02-21,vip
+CUST-00636,Mary Hunt,smyers@example.org,Robertton,SD,2024-08-31,new
+CUST-00637,James Nolan,thomas52@example.org,Jeffreyhaven,NH,2025-04-13,returning
+CUST-00638,Stephanie Dixon,brownsteven@example.net,South Tylermouth,LA,2025-10-08,returning
+CUST-00639,Hector Stephens,fernandezrandy@example.net,Danielmouth,NM,2025-10-10,vip
+CUST-00640,Brandi Morgan,amberdiaz@example.com,Martinezton,OR,2025-08-22,returning
+CUST-00641,Johnny Blanchard,ibenton@example.com,Sarahside,NY,2024-08-26,new
+CUST-00642,Erin Oneal,ilyons@example.com,Barberport,TN,2025-11-13,new
+CUST-00643,Patrick Hall,yolandaharris@example.org,Gilbertshire,ND,2026-07-02,new
+CUST-00644,Kelly Frey,hbaldwin@example.org,South Derekfort,PW,2024-05-04,vip
+CUST-00645,Sherry Brown,jason68@example.org,Medinahaven,NJ,2024-10-25,new
+CUST-00646,Norman Watson,melissalewis@example.org,North Cynthia,MO,2024-01-01,new
+CUST-00647,Donna Anderson,ntaylor@example.org,Pageton,IN,2024-06-30,new
+CUST-00648,Angela Moore,trevor72@example.org,North Eric,VI,2024-04-06,vip
+CUST-00649,Melissa Cox,patriciapalmer@example.org,Elizabethmouth,OH,2025-09-19,new
+CUST-00650,Brenda Velez,stewartmegan@example.net,Davisside,MH,2024-05-21,vip
+CUST-00651,Cassandra Smith,burnsdavid@example.org,Holmesside,KY,2023-10-07,vip
+CUST-00652,Stacy Rasmussen,jenniferjohnson@example.net,Karenchester,MS,2025-01-21,vip
+CUST-00653,Willie King,bishopsheryl@example.net,South Jeremy,VA,2023-08-13,returning
+CUST-00654,Donald Bailey,cjones@example.org,South Andreaton,SC,2026-06-13,returning
+CUST-00655,Lisa Wang,joanne62@example.net,East Zacharyburgh,PW,2024-01-01,vip
+CUST-00656,Danielle Leblanc,wwhite@example.com,Jacksonton,ID,2023-08-05,returning
+CUST-00657,Courtney Little,kenneth34@example.net,Tateside,MN,2025-10-26,vip
+CUST-00658,Stacy Franklin,matthew51@example.net,Lake Shawnaborough,OK,2025-07-20,new
+CUST-00659,Gene Harris,williamtucker@example.net,Matthewsborough,WY,2025-04-13,new
+CUST-00660,Amy Gonzales,jesus92@example.org,Rogersmouth,PA,2024-03-16,returning
+CUST-00661,Dr. Shelby Hayden MD,nicolebeltran@example.net,Micheleview,MP,2026-02-03,returning
+CUST-00662,Tina Forbes,victoria82@example.com,Allenhaven,SC,2026-01-04,new
+CUST-00663,Christine Walsh,andrea15@example.net,Port Oliviaborough,OR,2024-04-12,vip
+CUST-00664,Benjamin Rogers,cassandrasanders@example.org,East Selena,WI,2026-06-07,new
+CUST-00665,Mary Mcclure,becky54@example.com,Freemanborough,MH,2024-09-05,returning
+CUST-00666,Daniel Willis,chuerta@example.net,South Markberg,MT,2024-12-13,new
+CUST-00667,Sean Pena,nancy48@example.org,East Jameshaven,FM,2025-07-12,vip
+CUST-00668,Jennifer Foster,laura86@example.com,North Candicemouth,NY,2025-07-27,vip
+CUST-00669,Abigail Dunn,jjones@example.net,New David,PR,2024-07-03,returning
+CUST-00670,Amanda Ayala,melvinschaefer@example.com,West Brendafort,VT,2026-01-06,new
+CUST-00671,David Smith,diana51@example.net,West Mitchellberg,MA,2025-06-18,vip
+CUST-00672,Linda Flores,jeff16@example.net,West Samuel,DC,2025-07-27,vip
+CUST-00673,Heather Mercado,ucaldwell@example.net,Angelachester,FL,2024-05-23,new
+CUST-00674,Brandi Ortiz,jessicapaul@example.net,Douglaston,MP,2024-11-06,vip
+CUST-00675,Gregory Hall,eric03@example.org,Lauraside,MO,2023-11-16,vip
+CUST-00676,Sheena Chavez,ucaldwell@example.net,Wolfeborough,MA,2025-10-18,new
+CUST-00677,Greg Reynolds,andrew74@example.net,Allisonview,WY,2025-02-22,new
+CUST-00678,Megan Cochran,iwashington@example.com,North Lee,VI,2025-10-02,vip
+CUST-00679,Anthony Campbell,icannon@example.org,Adkinston,MH,2026-03-15,new
+CUST-00680,Christine Robinson,pkelly@example.com,Helenmouth,IA,2023-08-07,new
+CUST-00681,Victor Smith,kendra66@example.com,Lake Jacob,LA,2025-10-19,new
+CUST-00682,Christian Adams,tracey72@example.net,West Tammy,AK,2023-11-30,vip
+CUST-00683,Patrick Cook,anthony36@example.org,Lake Morgan,PW,2024-12-12,returning
+CUST-00684,Kristen Ross,kristyholmes@example.com,East Zachary,KS,2024-04-22,returning
+CUST-00685,James Stephens,billy92@example.com,Youngtown,LA,2023-09-01,new
+CUST-00686,Taylor Combs,kevindavis@example.net,East Morganborough,NH,2025-12-12,new
+CUST-00687,Timothy Murphy,omurphy@example.org,Smithshire,MT,2026-06-19,new
+CUST-00688,Antonio Logan,cherylwilkinson@example.net,Scottborough,WY,2025-08-15,returning
+CUST-00689,Mark Mills,peter90@example.net,Gregoryfurt,NJ,2025-05-18,returning
+CUST-00690,Amy Reynolds,smckee@example.org,Daniellestad,UT,2025-05-16,returning
+CUST-00691,Joshua Blackburn,owilliams@example.com,Lake Cherylhaven,AS,2025-05-05,vip
+CUST-00692,Debra Martinez,kennethsmith@example.org,West Janemouth,VA,2025-06-05,returning
+CUST-00693,Cathy Taylor,aliciapadilla@example.com,Stevenberg,WY,2023-09-24,returning
+CUST-00694,Tiffany Johnson,lee45@example.net,North Christine,CT,2026-02-20,vip
+CUST-00695,Shannon Obrien,carlyallen@example.org,Traceybury,MH,2025-06-20,returning
+CUST-00696,Ricardo Diaz,bcarter@example.org,Beckport,SD,2025-10-14,vip
+CUST-00697,Robert Brandt,ehall@example.org,South Angela,TN,2025-02-28,vip
+CUST-00698,Patricia Davidson,robert80@example.org,Port Seth,VA,2026-04-29,returning
+CUST-00699,Vincent Wilkinson,lauren71@example.net,Troybury,ND,2024-11-10,returning
+CUST-00700,Lisa Nichols,troy63@example.com,Conwayport,CA,2023-09-09,returning
+CUST-00701,Kristin Oliver,mgray@example.org,New Lisa,MT,2025-10-18,vip
+CUST-00702,Gina Lynch,wperry@example.org,Elizabethfort,LA,2026-04-06,vip
+CUST-00703,Robert Bailey,nicholas24@example.org,Port Devinstad,FL,2026-02-16,returning
+CUST-00704,Elizabeth Gross,alopez@example.net,Brownville,MD,2025-11-12,vip
+CUST-00705,Alexis Graham,michael93@example.com,Christianbury,NH,2025-12-28,new
+CUST-00706,Jackson Lewis,vincent15@example.net,Flowersmouth,CO,2024-07-10,returning
+CUST-00707,Joel Vasquez,qvazquez@example.net,North Davidfurt,KS,2025-07-26,vip
+CUST-00708,Karen Hoover,whiteelizabeth@example.org,East Alison,ID,2025-04-02,returning
+CUST-00709,Stephen Pollard,laura75@example.com,Thompsonmouth,MD,2025-12-18,returning
+CUST-00710,Stephanie Sanchez,butlerjohnny@example.com,Vincentmouth,KS,2026-01-01,vip
+CUST-00711,Tammie Olson,qjohnson@example.com,New Benjaminstad,AK,2023-11-10,vip
+CUST-00712,Karen Fox,lwhite@example.com,North David,NC,2025-09-27,vip
+CUST-00713,Christine Salinas,ksolomon@example.org,Lake Lisahaven,DE,2023-11-18,new
+CUST-00714,Cindy Turner,kaitlyn12@example.com,South Anthonyborough,TX,2024-07-07,returning
+CUST-00715,Jennifer Little,qlopez@example.com,Meyertown,HI,2024-06-27,returning
+CUST-00716,Jonathan Shelton,melvincarpenter@example.net,East Abigailstad,VA,2024-03-02,vip
+CUST-00717,Darren Cain,yburch@example.com,New Matthew,TN,2025-09-27,new
+CUST-00718,Kenneth Grant,hernandezjorge@example.net,Andrewburgh,IA,2024-04-22,returning
+CUST-00719,Lindsey Phillips,gary30@example.com,South Kelly,VI,2024-10-02,returning
+CUST-00720,Susan Kennedy,brian29@example.net,Perezchester,RI,2025-12-30,new
+CUST-00721,Erika Reyes,floydcarlos@example.com,Barreraberg,MH,2025-04-26,vip
+CUST-00722,Timothy Smith,patrick13@example.org,West Nicholas,OH,2024-01-21,vip
+CUST-00723,Roger Owens,eduke@example.com,East Barbara,NJ,2026-03-23,new
+CUST-00724,Daniel Robinson,ashannon@example.net,West Nathanielchester,KY,2025-02-25,new
+CUST-00725,Shannon Smith,adam94@example.net,West Scottmouth,FL,2025-02-15,returning
+CUST-00726,Colleen Schultz,martinezkatrina@example.com,Ricardoshire,KY,2024-08-18,new
+CUST-00727,Brian Williams,aaron38@example.com,Port Jonathan,NJ,2025-06-05,new
+CUST-00728,Elizabeth Leonard,hadams@example.org,East Rodneyberg,OH,2024-07-06,returning
+CUST-00729,Theresa Reese MD,josephwhite@example.net,Stephensonfurt,WV,2025-06-25,vip
+CUST-00730,Jeremy Chambers,klinelaura@example.org,South Nancy,PW,2024-08-17,vip
+CUST-00731,Joshua Cervantes,andrew24@example.com,Sullivanfort,FL,2025-09-08,new
+CUST-00732,Elizabeth Watkins,bsweeney@example.net,East Richard,MD,2025-03-04,vip
+CUST-00733,Laura George,robertlindsey@example.com,Port Sue,ID,2025-01-09,returning
+CUST-00734,Casey Lewis,christianharris@example.net,South Josephside,OK,2024-11-16,new
+CUST-00735,Taylor Chen,jasongarrett@example.com,North Erica,WV,2024-09-28,new
+CUST-00736,Jonathan Barnes,emccarthy@example.net,Leeshire,VA,2023-12-16,new
+CUST-00737,Ronald White,trojas@example.org,Gloverhaven,MT,2024-06-17,vip
+CUST-00738,Rachel Johnson,zacharyjenkins@example.com,Contrerasshire,RI,2025-09-03,new
+CUST-00739,Sandra Garcia,megan80@example.net,West Julian,MD,2025-09-22,returning
+CUST-00740,Mark Graham DVM,emily01@example.net,West Albert,OK,2025-06-05,returning
+CUST-00741,Marissa Beck,joneschristina@example.com,Loganhaven,CA,2024-10-15,vip
+CUST-00742,Angela Solis,guzmandonald@example.net,Catherineshire,PR,2026-05-23,returning
+CUST-00743,Ruth Farrell,cherylsawyer@example.org,West Jasonville,ID,2024-06-06,new
+CUST-00744,Lindsey Edwards,kmcdaniel@example.com,East Jasonfurt,NC,2026-02-05,vip
+CUST-00745,Alexander Smith,shieldsmarcia@example.org,Edwardsside,MT,2025-10-18,new
+CUST-00746,Joshua Grimes,uwilliams@example.org,Davidview,TX,2025-04-29,returning
+CUST-00747,Joseph Everett,ashleybooth@example.com,East Joshua,ND,2026-05-18,returning
+CUST-00748,Rachael Clements,adam44@example.net,Rodriguezborough,TN,2025-09-07,returning
+CUST-00749,Brian Parker,marcuswatson@example.org,Hendersonview,IA,2025-01-26,new
+CUST-00750,Susan Smith,briannafox@example.net,East Zacharyfurt,IA,2025-08-25,new
+CUST-00751,Michelle Kaufman,alex34@example.org,West Gregoryland,PR,2023-07-23,new
+CUST-00752,Diana Gilmore,drobbins@example.net,Masonside,NH,2023-11-14,returning
+CUST-00753,Wendy Weiss,georgemary@example.com,Port Deborah,NM,2026-02-17,vip
+CUST-00754,Donna Elliott,kpowell@example.com,West James,AR,2023-07-29,vip
+CUST-00755,Micheal Dean,sgonzalez@example.org,Andrewfort,OH,2025-05-24,new
+CUST-00756,Elizabeth Johnson,jose50@example.net,Jonesfurt,IL,2026-03-20,returning
+CUST-00757,Andrea Warren,michellefoley@example.com,Aliciahaven,LA,2024-05-01,new
+CUST-00758,Melissa Price,derrick54@example.org,Lake Jesse,PA,2025-04-22,new
+CUST-00759,Leah Goodwin,rforbes@example.net,East Shaneview,PR,2024-12-24,new
+CUST-00760,Kathy Hoffman,davisbenjamin@example.net,Christinastad,AR,2025-09-11,returning
+CUST-00761,Steven Martin,kevinmaldonado@example.net,Lake Brookemouth,DC,2025-09-15,vip
+CUST-00762,Paula Ball,amberwarren@example.com,Jodybury,WY,2025-07-31,returning
+CUST-00763,Alison Jacobson,woodwardrachel@example.net,Lake Tracey,MP,2026-06-24,vip
+CUST-00764,Caitlyn Moon,myersstacey@example.net,Parkmouth,PA,2024-02-25,vip
+CUST-00765,Billy Clayton,jford@example.net,Port John,MO,2025-05-24,returning
+CUST-00766,Sandy Holmes,shelia10@example.net,East Thomasbury,AL,2024-12-13,returning
+CUST-00767,Christian Salinas,leedebra@example.net,Floresmouth,AR,2024-12-07,new
+CUST-00768,Kimberly Powers,lmaxwell@example.org,North Ryanmouth,KS,2025-03-21,returning
+CUST-00769,Edward Thompson,robertrodriguez@example.org,Samanthaville,CO,2025-10-10,vip
+CUST-00770,Brandon Vasquez,patricia05@example.org,North Mary,TN,2023-12-17,returning
+CUST-00771,Nicole Howard,marthabranch@example.net,Lake John,IN,2023-08-30,vip
+CUST-00772,Ariel Carson,josephbailey@example.net,Lake Arielfort,WA,2026-01-25,vip
+CUST-00773,Francisco Ramirez,chanson@example.com,North Benjaminbury,CA,2025-08-16,new
+CUST-00774,Timothy Harper,meaganmacias@example.org,Bakermouth,IL,2024-06-16,returning
+CUST-00775,Karen Schneider,pcooper@example.org,West Kennethbury,MP,2023-10-01,vip
+CUST-00776,Cody Jackson Jr.,annamiller@example.net,Melissaburgh,ND,2025-12-06,returning
+CUST-00777,Allen Todd,bnguyen@example.net,Francoport,WY,2024-08-04,vip
+CUST-00778,Peter Beck,rachael27@example.net,South Jamie,NC,2024-06-19,returning
+CUST-00779,Eric Bean,uperez@example.com,Paulview,GU,2023-10-21,vip
+CUST-00780,Deanna Nguyen,umendoza@example.com,Bryanbury,AZ,2025-06-13,vip
+CUST-00781,Megan Williams,moorejeanette@example.net,Port Lisaview,SD,2024-03-04,returning
+CUST-00782,Rachel Nelson,darlene70@example.org,Michaelshire,WV,2026-01-16,new
+CUST-00783,Richard Michael,rglenn@example.com,Harveyshire,WA,2025-08-05,new
+CUST-00784,Kevin Smith,bradley37@example.org,Hancockbury,VI,2024-02-25,vip
+CUST-00785,Ryan Lopez,cbutler@example.net,South Francis,ID,2024-04-21,returning
+CUST-00786,Andrew Bennett,acannon@example.net,Clarkchester,MA,2024-12-08,vip
+CUST-00787,Noah Mcgrath,joyce65@example.com,West Ryan,MA,2024-04-29,vip
+CUST-00788,Thomas Black,william00@example.com,Hillhaven,KS,2023-07-30,new
+CUST-00789,Brandon Davis,jbailey@example.net,Hernandezside,SD,2026-05-14,returning
+CUST-00790,Laura Patel,lopezsusan@example.net,New Stephenhaven,WA,2024-03-23,returning
+CUST-00791,Alicia Parker,joshuamccann@example.com,New Ashley,PA,2024-11-10,new
+CUST-00792,Steven Johnson,smcgee@example.org,West Maryside,MI,2025-01-03,new
+CUST-00793,Amy Freeman,noah63@example.com,Port Judy,MD,2024-04-19,returning
+CUST-00794,Thomas Thompson,jonesbrian@example.org,Amymouth,CO,2023-08-12,new
+CUST-00795,Stephanie Cline,jonesjeffrey@example.com,Anthonyside,FM,2025-12-27,new
+CUST-00796,Danielle Baker,kelsey11@example.com,Jacksonhaven,TN,2026-05-01,new
+CUST-00797,Donald Simpson,nicoleestes@example.org,Adrianport,ID,2025-01-17,new
+CUST-00798,Kathy Becker,jensenisaac@example.net,Port Jenniferburgh,SD,2026-05-25,returning
+CUST-00799,Dustin Johnson,wwhite@example.org,Kathrynmouth,KS,2026-07-11,returning
+CUST-00800,Megan Martin,danielchristine@example.com,Gonzalezfort,WI,2026-06-26,vip
+CUST-00801,Jessica Roberts,pharrell@example.com,Lake Roberttown,NC,2024-11-06,new
+CUST-00802,Monica Mendoza,bjames@example.org,East Robert,IN,2024-08-08,vip
+CUST-00803,Alvin Malone,mreed@example.net,Evansmouth,ME,2025-07-21,returning
+CUST-00804,Dana Johnston,maurice58@example.org,East Megan,OK,2025-06-16,returning
+CUST-00805,Andrea Hardy,tracyhunt@example.net,New Tammy,WI,2026-05-26,new
+CUST-00806,Cory King,gsmith@example.net,Michelletown,AL,2023-11-20,new
+CUST-00807,Antonio Craig,jordannicole@example.org,Scottland,GA,2023-08-07,returning
+CUST-00808,Robin Lyons,parkermichael@example.org,East Brenda,HI,2025-06-27,new
+CUST-00809,Jessica Brown,strongdavid@example.com,Port Kathleen,UT,2024-07-22,new
+CUST-00810,Kimberly Johnson,richmondjustin@example.net,Deborahport,AK,2025-01-16,new
+CUST-00811,Darren Hartman MD,shawkins@example.net,Hartmanville,LA,2025-10-10,returning
+CUST-00812,David Lopez,yflynn@example.org,Valdezview,MN,2023-10-03,vip
+CUST-00813,Ethan Mendoza,kathleenbrown@example.com,Susantown,RI,2025-05-17,new
+CUST-00814,Jasmine Madden,meganpacheco@example.org,North Kaitlyn,NC,2024-09-17,new
+CUST-00815,Amanda Huynh,turnerderrick@example.org,North Lisa,WY,2026-04-17,vip
+CUST-00816,Eric Young,qwilson@example.com,New Ernest,AK,2025-01-02,vip
+CUST-00817,Traci Hogan,pgarcia@example.org,East Joelmouth,WV,2023-12-07,returning
+CUST-00818,Nicole Smith,deborahcastillo@example.com,North Brenda,AL,2024-03-19,new
+CUST-00819,Michael Miller,kflores@example.org,Jimburgh,NY,2024-09-03,new
+CUST-00820,Alyssa Moore,brandyhorn@example.com,South Debbietown,GA,2025-07-13,vip
+CUST-00821,William Berry,madisonhernandez@example.org,Gregoryland,FM,2023-08-24,new
+CUST-00822,Caroline Ochoa,ddelgado@example.net,West Katie,CA,2024-06-15,new
+CUST-00823,Connor Woods,slarsen@example.com,Cunninghamburgh,NY,2024-04-26,returning
+CUST-00824,Theresa Morales,dennis41@example.org,South Roger,IA,2024-11-11,returning
+CUST-00825,Angela Walls,jamesayala@example.org,Maryfurt,HI,2025-01-21,new
+CUST-00826,Andrea Lowery,susan99@example.com,Lake Christian,MT,2025-11-22,vip
+CUST-00827,Penny Bryant,jschroeder@example.com,North Mary,SC,2025-05-26,returning
+CUST-00828,Richard Meadows,markrubio@example.org,Lake Richardshire,SD,2025-02-03,vip
+CUST-00829,Timothy Warner,ianderson@example.org,Gregoryville,RI,2024-11-09,new
+CUST-00830,Gina Wilson,johnolson@example.org,Port Vincent,CA,2025-01-18,returning
+CUST-00831,Leslie Lewis,uperry@example.org,Davisborough,PW,2023-08-16,new
+CUST-00832,Laura Butler,nicholasmiller@example.com,Alexandertown,NH,2024-05-27,vip
+CUST-00833,Paul West,charles32@example.com,North Christopher,PW,2026-06-07,new
+CUST-00834,Donna Gonzalez,matthewmiller@example.net,Fernandoport,FL,2024-05-26,returning
+CUST-00835,Yvette Lewis,matthewwood@example.org,South Ashleyland,CT,2024-05-25,new
+CUST-00836,Melissa Berg,webertiffany@example.com,Edgarburgh,GU,2025-04-10,vip
+CUST-00837,Gary Roberts,xwright@example.com,North Reneemouth,IN,2024-01-11,vip
+CUST-00838,Evelyn Blanchard,jhenry@example.org,New Kimberlyville,KS,2024-01-27,returning
+CUST-00839,Colin Ali,richard21@example.org,South Kristenmouth,VA,2026-05-15,returning
+CUST-00840,Adrian Trevino,kimberlyaguilar@example.com,West Lindamouth,FL,2026-04-22,returning
+CUST-00841,Aaron Aguilar,rebecca56@example.com,New Micheal,PA,2023-09-20,vip
+CUST-00842,Rachel Farrell,blankenshipjamie@example.net,Kingburgh,UT,2024-03-09,new
+CUST-00843,Cassidy Stokes DDS,bellwilliam@example.org,Sarahland,ND,2026-01-13,vip
+CUST-00844,Michael Randolph,heather78@example.net,Port Collinville,WV,2024-10-26,returning
+CUST-00845,Jennifer Vaughn,allisonbyrd@example.net,Wrighthaven,NE,2023-08-19,vip
+CUST-00846,Andrew Hughes,llewis@example.org,South Ashleyhaven,CO,2026-06-15,new
+CUST-00847,Kelli Kramer,melanieestes@example.com,Mcguireside,FL,2023-07-23,new
+CUST-00848,Paula Johnson,bcantu@example.net,North Paige,RI,2025-06-07,vip
+CUST-00849,Deborah Carter,austinkatrina@example.org,East Janet,ID,2026-03-07,returning
+CUST-00850,Samantha Mcclure,paynesherri@example.com,New Cynthia,NY,2023-10-03,returning
+CUST-00851,Emily Sanchez,susangoodman@example.net,Cardenasburgh,MS,2024-11-05,returning
+CUST-00852,Frank Dyer,james56@example.net,West Charlesberg,MP,2023-10-25,new
+CUST-00853,Taylor Bautista,brittanyhebert@example.net,Karenberg,LA,2025-08-31,returning
+CUST-00854,Jennifer Hopkins,joshuabecker@example.net,North Jessica,MD,2026-06-15,vip
+CUST-00855,Stefanie Harrison,penapatrick@example.org,Marshallfort,DE,2025-02-01,new
+CUST-00856,Katherine Love,irush@example.com,Sarahview,UT,2026-06-07,vip
+CUST-00857,Michelle Howell,cynthiadavis@example.org,Hollyfort,KY,2024-09-06,returning
+CUST-00858,Jessica Morris,davisstephen@example.com,Lake Jasonland,NM,2025-11-25,returning
+CUST-00859,Nicole Hess,lscott@example.com,North Michelle,DE,2024-05-30,vip
+CUST-00860,Carolyn Atkinson,allenamanda@example.com,Edwardsport,LA,2026-01-01,new
+CUST-00861,Kevin Ross,shannon12@example.org,Wileyside,IA,2023-12-10,returning
+CUST-00862,Brandy Thompson,ryanwoods@example.net,Lake Amymouth,HI,2025-07-17,new
+CUST-00863,Jill Tyler,esmith@example.com,Jamieland,CO,2025-06-28,returning
+CUST-00864,Sean Henry,tfoster@example.org,East Paul,CA,2024-12-16,new
+CUST-00865,Yvonne Smith,eking@example.org,Haneybury,NH,2026-04-03,vip
+CUST-00866,Tara Goodwin,brownrebecca@example.com,Lake Travis,MI,2025-12-02,returning
+CUST-00867,Katie Schmitt,charles62@example.com,Tuckerfurt,NE,2023-11-10,new
+CUST-00868,Lisa Eaton,melanie31@example.com,East Joshua,NE,2026-01-23,returning
+CUST-00869,Joseph Kaufman,paul30@example.net,East Marciaburgh,RI,2026-04-10,returning
+CUST-00870,Alexandria Turner,emilyrodriguez@example.org,Robertsshire,FL,2026-02-17,returning
+CUST-00871,Mark Moss,rodney57@example.com,South Carrie,CA,2026-05-02,returning
+CUST-00872,Joel Diaz,michael00@example.net,Davidtown,ID,2024-06-29,returning
+CUST-00873,Barbara Dennis,scottroberts@example.net,West Judy,MA,2024-12-02,returning
+CUST-00874,David Middleton,ramirezchristopher@example.org,East Debbie,KS,2024-12-28,new
+CUST-00875,Darren Drake DDS,echapman@example.org,Yoderview,LA,2024-12-24,new
+CUST-00876,Anthony Lloyd,nthomas@example.com,North Kristiton,VT,2024-06-12,vip
+CUST-00877,Wanda Collins,thenson@example.org,Xavierton,NM,2026-07-11,vip
+CUST-00878,Chris Johnson,chaveztonya@example.com,South Laura,WV,2024-02-01,returning
+CUST-00879,Kyle Snyder,lharris@example.net,North Jeremyberg,WI,2025-01-23,returning
+CUST-00880,Andrea Ewing,rdorsey@example.net,North Lindamouth,ME,2024-03-23,returning
+CUST-00881,Christopher Kelly,bernardtonya@example.org,Carolhaven,NY,2025-09-17,returning
+CUST-00882,Barbara Rodgers,angelicawilson@example.com,Johnsontown,TN,2023-09-20,vip
+CUST-00883,Brandi Roberts,glennmurphy@example.com,New Donna,MA,2024-06-20,vip
+CUST-00884,Karen Gibson,pdawson@example.net,West Claudia,ND,2026-03-25,vip
+CUST-00885,Sean Johnson,rjohnson@example.org,North Jeremy,NH,2025-03-14,returning
+CUST-00886,Rachel Graham,brandonfoster@example.com,Port Aaron,AK,2023-10-12,returning
+CUST-00887,Stefanie Kerr,brownandrea@example.org,Robertberg,MI,2026-05-08,new
+CUST-00888,Harold Parker,xpeterson@example.com,Davidville,MA,2024-04-15,vip
+CUST-00889,April Brown,briannahunter@example.com,Jamesmouth,MN,2026-07-21,new
+CUST-00890,Kevin Ramos,ijones@example.net,Port Heatherland,WY,2024-02-15,new
+CUST-00891,George Morgan,amber14@example.net,West Brianfort,NH,2024-08-27,vip
+CUST-00892,Angela Evans,gpowell@example.net,Loganview,MD,2025-07-23,returning
+CUST-00893,James Patrick,aschneider@example.net,Andrewfort,NE,2024-11-26,new
+CUST-00894,April Harris,gabrielcarpenter@example.com,Annetteland,NH,2025-11-22,new
+CUST-00895,David Miller,heatherwilliams@example.org,West Aaronbury,MT,2023-08-27,vip
+CUST-00896,Scott Roberts,respinoza@example.com,West Samantha,SD,2025-06-03,returning
+CUST-00897,Justin Lewis,johnjohnson@example.com,Lake Stevenstad,IN,2025-06-10,new
+CUST-00898,Jeffrey Taylor,iwilson@example.net,Mendozashire,UT,2024-05-15,new
+CUST-00899,Margaret Edwards,thomasconrad@example.net,Stevenfort,MN,2023-12-15,new
+CUST-00900,George Smith,julietaylor@example.org,South Frances,GU,2023-09-04,new
+CUST-00901,Brandon Jackson,jeffrey84@example.org,New Kimmouth,CT,2024-12-18,returning
+CUST-00902,Daniel Small,hchristensen@example.net,Millerport,WY,2025-10-02,new
+CUST-00903,Katie Parker,kristen92@example.org,Davidfort,UT,2024-06-13,new
+CUST-00904,Lisa Beck,evansilva@example.com,East Courtney,ID,2026-04-24,returning
+CUST-00905,Stacie Murray,carlosclark@example.org,Willismouth,MA,2026-04-03,vip
+CUST-00906,Robin Castillo,stevensnicole@example.com,Lake Vanessahaven,MO,2026-06-05,vip
+CUST-00907,Crystal Ayers,lori48@example.net,East Kellyfort,HI,2025-01-25,new
+CUST-00908,Emily Martin,sparkscole@example.net,South Robertside,AR,2025-06-26,returning
+CUST-00909,Louis Lowery,cfreeman@example.com,Port Gary,IN,2025-01-14,vip
+CUST-00910,Martin Levy,fletcherashley@example.net,Wilsonport,LA,2023-11-10,new
+CUST-00911,John Brown,courtney86@example.net,Port Bobbytown,DC,2023-08-13,returning
+CUST-00912,Rachel Smith,ramseymegan@example.org,Hortonchester,PA,2026-06-16,new
+CUST-00913,Diane Gibson,rodgerstroy@example.net,West Hannah,LA,2026-02-23,returning
+CUST-00914,Tyler Smith,erika91@example.com,Davidview,MT,2025-09-07,returning
+CUST-00915,Andrew Logan,dwaller@example.com,Mcdowellmouth,NJ,2024-03-02,vip
+CUST-00916,Dylan Mitchell,steven67@example.org,East Michaelshire,MS,2024-09-24,new
+CUST-00917,Duane Hernandez,ali@example.org,North Crystalview,NM,2024-11-29,new
+CUST-00918,Karl Armstrong,jasmine67@example.org,South Thomas,AL,2023-12-25,new
+CUST-00919,Cynthia Smith,kevin94@example.net,Smithchester,WV,2024-04-14,returning
+CUST-00920,Wyatt Chavez,rjenkins@example.org,Vargasview,CO,2024-12-24,returning
+CUST-00921,Robert Valentine,gerald31@example.org,North Ashley,CO,2026-04-25,vip
+CUST-00922,William Phillips,jimenezstephanie@example.com,Lake Douglas,AK,2024-05-20,new
+CUST-00923,Keith Hunter,thomascharles@example.com,Kramermouth,DC,2025-03-06,vip
+CUST-00924,Susan Mendoza,stevenwoods@example.com,Millermouth,DE,2023-10-15,vip
+CUST-00925,Troy Christian,richardphillips@example.com,Thomasbury,NH,2023-12-27,new
+CUST-00926,Sharon Dougherty,woodwardadam@example.net,Mikaylafort,KY,2025-11-29,vip
+CUST-00927,Misty Jackson,emoore@example.com,North Joshua,OK,2024-06-09,vip
+CUST-00928,Mary Young,hoganchristopher@example.com,Port William,IA,2026-01-11,returning
+CUST-00929,David Bell,andersonchase@example.net,New Stephanie,NY,2024-10-13,new
+CUST-00930,Kenneth Carney,ymccoy@example.net,South Erica,AL,2024-08-21,returning
+CUST-00931,Jeffrey Sherman,onguyen@example.org,East Linda,IA,2024-10-06,new
+CUST-00932,Daniel Sparks,joeljohnson@example.com,New Stevenland,VA,2026-03-24,vip
+CUST-00933,Joseph Mccoy,jacobsonthomas@example.net,North Chadshire,OH,2024-12-14,returning
+CUST-00934,Diana Walters,ileon@example.com,Jensenchester,AR,2025-11-28,returning
+CUST-00935,Robert Hurley,henrytodd@example.com,Robinstad,FM,2023-10-17,new
+CUST-00936,Brooke Lee,michael88@example.com,Mcphersonshire,AK,2024-08-13,returning
+CUST-00937,Jaime Campbell,nathanielreynolds@example.net,Wilsontown,NV,2025-01-04,new
+CUST-00938,Gregory Thompson,megan66@example.com,Port Ethan,OR,2025-05-24,new
+CUST-00939,John Martin,tammybond@example.org,Lydiaburgh,NH,2026-07-18,vip
+CUST-00940,Mary Lawrence,heathermartinez@example.com,Port Kevin,AR,2026-06-29,new
+CUST-00941,Peter Ortiz,laura24@example.net,Port Russell,MP,2025-12-12,vip
+CUST-00942,Chloe Cook,jenniferjones@example.org,Joshuaville,VI,2023-09-21,new
+CUST-00943,Christopher Gilbert,barnesdiana@example.com,Port Jason,IA,2025-10-12,returning
+CUST-00944,Jennifer Lynn,victoriaschneider@example.com,Port Ricky,CT,2025-06-28,returning
+CUST-00945,Christopher Lee,johnmaxwell@example.org,Webbburgh,VT,2025-01-09,new
+CUST-00946,Jason Mathews,maynardelizabeth@example.com,Douglasshire,WA,2025-04-20,new
+CUST-00947,Erin Raymond,psanchez@example.net,East Jerry,WI,2026-02-15,new
+CUST-00948,Timothy Holden,wcox@example.org,Davidburgh,NH,2024-09-30,vip
+CUST-00949,Angela Clark,khenderson@example.com,Quinnberg,VI,2024-12-27,returning
+CUST-00950,Casey Washington,darren58@example.com,North Julia,DE,2025-02-16,returning
+CUST-00951,David Wallace,sphillips@example.net,Angieberg,NM,2024-11-19,new
+CUST-00952,Ashley Mendoza,mccallrichard@example.net,Pearsonmouth,IL,2026-03-07,new
+CUST-00953,Sandra Williams,christopher56@example.org,New Dawn,OR,2025-12-11,vip
+CUST-00954,Brian Jackson,tracyli@example.com,Lloydland,NY,2025-11-22,new
+CUST-00955,William Delgado,sydneycobb@example.net,Bassfort,AL,2026-07-09,vip
+CUST-00956,Steven Johnson,turnernancy@example.org,South Cassandraville,DC,2024-06-23,returning
+CUST-00957,April Santiago,tdudley@example.org,Jasonview,PA,2026-04-09,vip
+CUST-00958,William Martinez,danielle84@example.org,Justinton,MD,2025-12-22,returning
+CUST-00959,Maria Johnson,antoniosuarez@example.com,West Michaelfort,OK,2024-02-20,vip
+CUST-00960,Cynthia Myers,tammie69@example.org,Robertburgh,ME,2025-03-31,new
+CUST-00961,Barbara Cummings,thamilton@example.org,West Cynthiashire,AS,2026-04-30,returning
+CUST-00962,Vanessa Hoover,jenniferlee@example.net,Victorberg,WA,2024-02-22,returning
+CUST-00963,Patrick Blake,blackwendy@example.org,Lisaside,VA,2024-10-28,vip
+CUST-00964,Margaret Morales,grosssherry@example.org,Andersonbury,PW,2026-05-13,returning
+CUST-00965,Emily Gallagher,harrisjohn@example.com,Cherylfort,MH,2026-04-15,returning
+CUST-00966,William Barnes,lmiller@example.com,East Alexander,MN,2023-10-22,returning
+CUST-00967,Andrea Barnes,jimmycurry@example.com,East Timothy,KY,2024-06-28,vip
+CUST-00968,Victor Spencer,qlowery@example.org,East Shannon,SD,2023-09-20,new
+CUST-00969,Karen Fields,travis83@example.org,Williamsburgh,GA,2025-04-21,vip
+CUST-00970,Alexis Lee,amberlewis@example.org,West Karinaview,MD,2024-11-25,new
+CUST-00971,Barry Morrison,michelle02@example.org,South Carlos,HI,2025-09-21,returning
+CUST-00972,Mark Jones,thart@example.org,Port Toni,KY,2024-03-10,new
+CUST-00973,James Phillips,sharon27@example.org,West Monica,NY,2024-09-29,vip
+CUST-00974,Heather Cole,phoward@example.com,New Bruce,VI,2024-05-28,new
+CUST-00975,Christopher Martin,stephanie71@example.com,Cuevasburgh,WI,2023-10-06,vip
+CUST-00976,Dorothy Gaines,matthew62@example.org,Gibsonland,SD,2024-06-21,returning
+CUST-00977,Mr. Andrew Hamilton,ogreen@example.com,North Zacharymouth,LA,2026-04-08,vip
+CUST-00978,Jason Luna,gchoi@example.net,Dominguezburgh,NE,2026-06-18,vip
+CUST-00979,Aaron Garcia,valeriearnold@example.net,New Joshuaport,AK,2025-10-06,returning
+CUST-00980,Brittney Noble,staceyanthony@example.com,East Josemouth,TX,2024-04-18,returning
+CUST-00981,Keith Jacobs,barnespaige@example.com,Ericaborough,TX,2024-12-22,vip
+CUST-00982,Stephen Harris,ulawrence@example.org,Lake Crystalville,IA,2025-03-03,new
+CUST-00983,Rodney Perry,christopher80@example.org,North Erikhaven,PW,2023-12-01,returning
+CUST-00984,Erica Alvarado,fmiller@example.net,Martinezmouth,NY,2025-02-07,returning
+CUST-00985,Charles Lamb,rramirez@example.org,Thomashaven,FM,2025-08-28,vip
+CUST-00986,Malik Solomon,daniel62@example.org,Reidview,PA,2025-08-19,vip
+CUST-00987,Kristin Fuller,patriciamendoza@example.net,North Stacey,CA,2024-05-11,vip
+CUST-00988,Jason Adams,cheryl54@example.net,Josephfurt,PR,2025-10-21,vip
+CUST-00989,Chelsea Roberts DDS,webbjoshua@example.net,West Donnaborough,WA,2023-09-03,vip
+CUST-00990,Sandra Singleton,dbarton@example.com,Connerstad,TX,2024-09-15,vip
+CUST-00991,Sara Tucker,john43@example.org,Courtneytown,GU,2024-01-22,vip
+CUST-00992,Samantha Vaughan,alexandra95@example.com,Ortizberg,AR,2025-12-19,vip
+CUST-00993,Christopher Crawford,shawn99@example.com,Jenniferhaven,KS,2024-08-08,returning
+CUST-00994,Paul Thompson,samanthayoung@example.com,Davisside,DC,2025-10-05,returning
+CUST-00995,Glenn Williams,loripatel@example.com,Rogersville,MH,2025-02-10,returning
+CUST-00996,Mr. Scott Cox,christopherlynch@example.com,Lake Christophertown,IA,2026-01-17,returning
+CUST-00997,Omar Clayton,westkatherine@example.org,North Marissa,VT,2025-02-18,vip
+CUST-00998,Christy Anderson,stephaniewood@example.org,West Amybury,AS,2023-11-02,new
+CUST-00999,Joel Paul,williamflores@example.net,Melissaton,WY,2026-03-02,new
+CUST-01000,Melissa Johnston,moorearthur@example.net,South Sandraborough,DE,2024-10-10,returning

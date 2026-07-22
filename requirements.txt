@@ -1,0 +1,4 @@
+pandas>=2.2.0
+faker>=25.0.0
+pyspark>=3.5.0
+pytest>=8.0.0
